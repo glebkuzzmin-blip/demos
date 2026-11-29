@@ -1,0 +1,1140 @@
+<!DOCTYPE html>
+<html lang="ru" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Окна Дим — Пластиковые окна WDS в Волгограде от производителя</title>
+
+  <!-- Шрифт Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+          colors: {
+            ice: '#F4F7FA',
+            surface: '#FFFFFF',
+            navy: '#0F172A',
+            slateMuted: '#475569',
+            brand: '#0284C7',
+            brandDark: '#0369A1',
+            warm: '#EA580C',
+            warmDark: '#C2410C',
+            line: '#E2E8F0',
+          },
+        },
+      },
+    };
+  </script>
+
+  <!-- Глобальный обработчик ошибок изображений -->
+  <script>
+    window.handleOknaImgError = function (img) {
+      if (!img || img.getAttribute('data-fb') === '1') return;
+      img.setAttribute('data-fb', '1');
+      const alt = encodeURIComponent(img.getAttribute('alt') || 'Окна Дим Волгоград');
+      img.src = `https://placehold.co/800x560/0F172A/F4F7FA?text=${alt}`;
+    };
+  </script>
+</head>
+<body class="bg-ice text-navy font-sans antialiased selection:bg-brand/20 selection:text-navy overflow-x-hidden">
+
+  <!-- ==================== ОСНОВНАЯ ШАПКА ==================== -->
+  <header class="sticky top-0 z-40 bg-surface/95 backdrop-blur-md border-b border-line shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 md:h-20 gap-3">
+
+        <!-- Логотип -->
+        <a href="#top" class="flex items-center gap-3 group">
+          <div class="w-10 h-10 rounded-xl bg-brand text-white flex items-center justify-center shadow-sm group-hover:bg-navy transition-colors">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <rect x="3" y="3" width="18" height="18" rx="2" stroke-width="2" />
+              <line x1="12" y1="3" x2="12" y2="21" stroke-width="2" />
+              <line x1="12" y1="12" x2="21" y2="12" stroke-width="2" />
+            </svg>
+          </div>
+          <div class="leading-tight">
+            <div class="font-black text-base sm:text-lg tracking-tight text-navy">ОКНА ДИМ</div>
+            <div class="text-[11px] font-medium text-slateMuted hidden sm:block">Собственное производство WDS • Волгоград</div>
+          </div>
+        </a>
+
+        <!-- Навигация Desktop -->
+        <nav class="hidden lg:flex items-center gap-1 text-sm font-semibold text-slateMuted whitespace-nowrap">
+          <a href="#products" class="px-3 py-2 rounded-lg hover:bg-ice hover:text-navy transition-colors">Виды окон</a>
+          <a href="#profiles" class="px-3 py-2 rounded-lg hover:bg-ice hover:text-navy transition-colors">Профили WDS</a>
+          <a href="#calculator" class="px-3 py-2 rounded-lg hover:bg-ice hover:text-navy transition-colors">Калькулятор</a>
+          <a href="#process" class="px-3 py-2 rounded-lg hover:bg-ice hover:text-navy transition-colors">Этапы</a>
+          <a href="#faq" class="px-3 py-2 rounded-lg hover:bg-ice hover:text-navy transition-colors">Вопросы</a>
+          <a href="#contacts" class="px-3 py-2 rounded-lg hover:bg-ice hover:text-navy transition-colors">Контакты</a>
+        </nav>
+
+        <!-- Телефон и кнопки -->
+        <div class="flex items-center gap-2.5 shrink-0">
+          <a href="tel:+79377145500" class="hidden md:inline-flex lg:hidden xl:inline-flex items-center whitespace-nowrap text-sm font-extrabold text-navy hover:text-brand transition-colors mr-1">
+            8-937-714-5500
+          </a>
+
+          <a href="https://wa.me/79377145500" target="_blank" rel="noopener noreferrer" title="WhatsApp" class="hidden sm:inline-flex items-center justify-center w-10 h-10 rounded-xl bg-emerald-500 text-white hover:bg-emerald-600 transition-colors shadow-sm shrink-0">
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.359 5l-1.422 5.188 5.313-1.391c1.469.797 3.125 1.219 4.719 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.125c-.25.703-1.438 1.344-2 1.422-.516.078-1.188.109-1.922-.125-.453-.141-1.031-.344-1.766-.656-3.094-1.344-5.109-4.469-5.266-4.672-.156-.203-1.266-1.688-1.266-3.219 0-1.531.797-2.281 1.078-2.594.281-.313.625-.391.828-.391.203 0 .406.016.594.016.188 0 .438-.078.688.516.25.609.859 2.094 .938 2.25.078.156.125.344.016.547-.109.203-.156.344-.313.516-.156.172-.328.391-.469.531-.156.156-.328.328-.141.656.188.328.828 1.375 1.781 2.219 1.219 1.094 2.25 1.438 2.578 1.594.328.156.516.141.703-.078.188-.219.813-.953 1.031-1.281.219-.328.438-.281.734-.172.297.109 1.891.891 2.219 1.047.328.156.547.234.625.375.078.141.078.813-.172 1.516z"/>
+            </svg>
+          </a>
+
+          <button type="button" onclick="openMeasureModal('Бесплатный замер')" class="hidden sm:inline-flex whitespace-nowrap px-4 py-2.5 rounded-xl bg-warm text-white text-sm font-bold hover:bg-warmDark transition-colors shadow-sm shrink-0">
+            Записаться на замер
+          </button>
+
+          <a href="tel:+79377145500" aria-label="Позвонить" class="sm:hidden p-2.5 rounded-xl bg-brand text-white">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+            </svg>
+          </a>
+
+          <button type="button" onclick="toggleMobileMenu()" aria-label="Открыть меню" class="lg:hidden p-2.5 rounded-xl border border-line bg-ice">
+            <svg class="w-5 h-5 text-navy" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Мобильное меню -->
+      <div id="mobileMenu" class="hidden lg:hidden pb-4 pt-3 border-t border-line space-y-1.5">
+        <a href="#products" onclick="toggleMobileMenu(false)" class="block px-3 py-2.5 rounded-xl hover:bg-ice font-semibold">Виды окон и остекление</a>
+        <a href="#profiles" onclick="toggleMobileMenu(false)" class="block px-3 py-2.5 rounded-xl hover:bg-ice font-semibold">Профильные системы WDS</a>
+        <a href="#calculator" onclick="toggleMobileMenu(false)" class="block px-3 py-2.5 rounded-xl bg-brand/10 text-brand font-bold">Калькулятор окон</a>
+        <a href="#process" onclick="toggleMobileMenu(false)" class="block px-3 py-2.5 rounded-xl hover:bg-ice font-semibold">Как мы работаем</a>
+        <a href="#faq" onclick="toggleMobileMenu(false)" class="block px-3 py-2.5 rounded-xl hover:bg-ice font-semibold">Частые вопросы</a>
+        <a href="#contacts" onclick="toggleMobileMenu(false)" class="block px-3 py-2.5 rounded-xl hover:bg-ice font-semibold">Контакты</a>
+        <div class="pt-2 grid grid-cols-2 gap-2">
+          <a href="tel:+79377145500" class="text-center py-2.5 rounded-xl bg-navy text-white text-xs font-bold">8-937-714-5500</a>
+          <a href="tel:+79173331222" class="text-center py-2.5 rounded-xl bg-navy/85 text-white text-xs font-bold">8-917-333-1222</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== HERO-СЕКЦИЯ ==================== -->
+  <section id="top" class="relative pt-10 pb-14 sm:pt-16 sm:pb-20 border-b border-line overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+
+        <!-- Левая часть -->
+        <div class="lg:col-span-6 space-y-6">
+          <div class="inline-flex flex-wrap items-center gap-2 px-3.5 py-1.5 rounded-full bg-surface border border-line text-xs font-bold text-brand shadow-sm">
+            <span class="w-2 h-2 rounded-full bg-warm animate-pulse"></span>
+            Экономия от 30% по программе «Тёплый дом»
+          </div>
+
+          <h1 class="text-3xl sm:text-5xl font-black tracking-tight text-navy leading-[1.08]">
+            Металлопластиковые окна <span class="text-brand">WDS</span> в Волгограде
+          </h1>
+
+          <p class="text-base sm:text-lg text-slateMuted leading-relaxed">
+            Собственное автоматизированное производство «Окна Дим». Работаем во всех районах Волгограда — от замера до монтажа по ГОСТу с официальной гарантией 5 лет.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-3 pt-1">
+            <a href="#calculator" class="px-6 py-3.5 rounded-xl bg-warm text-white font-bold text-sm sm:text-base hover:bg-warmDark transition-colors shadow-md shadow-warm/20">
+              Рассчитать стоимость окна
+            </a>
+            <button type="button" onclick="openMeasureModal('Бесплатный замер')" class="px-6 py-3.5 rounded-xl bg-navy text-white font-bold text-sm sm:text-base hover:bg-brand transition-colors">
+              Вызвать замерщика
+            </button>
+          </div>
+
+          <!-- Быстрые кликабельные контакты -->
+          <div class="flex flex-wrap items-center gap-x-5 gap-y-2 pt-3 border-t border-line text-xs sm:text-sm font-bold">
+            <a href="tel:+79377145500" class="text-navy hover:text-brand transition-colors">📞 8-937-714-5500</a>
+            <a href="tel:+79173331222" class="text-navy hover:text-brand transition-colors">📞 8-917-333-1222</a>
+            <a href="mailto:oknadim2009@yandex.ru" class="text-brand hover:underline">✉️ oknadim2009@yandex.ru</a>
+          </div>
+        </div>
+
+        <!-- Правая часть: новое фото современного остекления + технологический бейдж -->
+        <div class="lg:col-span-6">
+          <div class="relative rounded-3xl overflow-hidden bg-navy shadow-2xl border border-line aspect-[16/11]">
+            <img
+              src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85"
+              alt="Современные пластиковые окна WDS в доме"
+              onerror="handleOknaImgError(this)"
+              class="w-full h-full object-cover"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-navy/85 via-navy/20 to-transparent flex flex-col justify-between p-5 sm:p-7">
+              <div class="flex justify-between items-start gap-2">
+                <span class="px-3 py-1.5 rounded-xl bg-white/95 backdrop-blur-sm text-navy text-xs font-extrabold shadow">
+                  Профиль WDS • 4, 5 и 6 камер
+                </span>
+                <span class="px-3 py-1.5 rounded-xl bg-warm text-white text-xs font-extrabold shadow">
+                  Гарантия 5 лет
+                </span>
+              </div>
+
+              <div class="grid grid-cols-3 gap-2.5 sm:gap-4 bg-white/10 backdrop-blur-md border border-white/20 rounded-2xl p-3.5 sm:p-4 text-white">
+                <div>
+                  <div class="text-lg sm:text-2xl font-black">82 мм</div>
+                  <div class="text-[11px] text-slate-200">Макс. глубина</div>
+                </div>
+                <div class="border-x border-white/15 px-2.5">
+                  <div class="text-lg sm:text-2xl font-black">11+ лет</div>
+                  <div class="text-[11px] text-slate-200">На рынке ВЛГ</div>
+                </div>
+                <div>
+                  <div class="text-lg sm:text-2xl font-black">ГОСТ</div>
+                  <div class="text-[11px] text-slate-200">Точный монтаж</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- 4 ключевых преимущества (с оригинального сайта) -->
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 mt-10 sm:mt-14">
+        <div class="bg-surface rounded-2xl p-5 border border-line flex items-center gap-4 shadow-sm">
+          <div class="w-12 h-12 rounded-xl bg-brand/10 text-brand flex items-center justify-center shrink-0">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4m0 0h4M4 4l5 5m11-1V4m0 0h-4m4 0l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg>
+          </div>
+          <div>
+            <div class="font-extrabold text-sm text-navy">ГРАМОТНЫЙ ЗАМЕР</div>
+            <div class="text-xs text-slateMuted mt-0.5">Точность до миллиметра</div>
+          </div>
+        </div>
+        <div class="bg-surface rounded-2xl p-5 border border-line flex items-center gap-4 shadow-sm">
+          <div class="w-12 h-12 rounded-xl bg-brand/10 text-brand flex items-center justify-center shrink-0">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+          </div>
+          <div>
+            <div class="font-extrabold text-sm text-navy">ДОСТАВКА В СРОК</div>
+            <div class="text-xs text-slateMuted mt-0.5">Собственный транспорт</div>
+          </div>
+        </div>
+        <div class="bg-surface rounded-2xl p-5 border border-line flex items-center gap-4 shadow-sm">
+          <div class="w-12 h-12 rounded-xl bg-brand/10 text-brand flex items-center justify-center shrink-0">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+          </div>
+          <div>
+            <div class="font-extrabold text-sm text-navy">МОНТАЖ ПО ГОСТу</div>
+            <div class="text-xs text-slateMuted mt-0.5">Опытные бригады</div>
+          </div>
+        </div>
+        <div class="bg-surface rounded-2xl p-5 border border-line flex items-center gap-4 shadow-sm">
+          <div class="w-12 h-12 rounded-xl bg-warm/10 text-warm flex items-center justify-center shrink-0">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+          </div>
+          <div>
+            <div class="font-extrabold text-sm text-navy">ГАРАНТИЯ 5 ЛЕТ</div>
+            <div class="text-xs text-slateMuted mt-0.5">По официальному договору</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== ТЕХНОЛОГИИ И ПРОФИЛЬНЫЕ СИСТЕМЫ WDS (ИНЖЕНЕРНЫЕ СХЕМЫ) ==================== -->
+  <section id="profiles" class="py-16 sm:py-20 bg-surface border-b border-line">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+        <div class="max-w-2xl">
+          <div class="text-xs font-bold uppercase tracking-widest text-brand mb-2">Технологии остекления</div>
+          <h2 class="text-2xl sm:text-4xl font-black tracking-tight text-navy">Профильные системы WDS в разрезе</h2>
+          <p class="text-sm sm:text-base text-slateMuted mt-3">
+            Наглядно показываем конструкцию каждого профиля: количество воздушных камер, монтажную глубину, стальное армирование 1,4+ мм и теплосбережение.
+          </p>
+        </div>
+        <div class="inline-flex items-center gap-2 px-4 py-2.5 rounded-2xl bg-ice border border-line text-xs font-bold text-navy self-start">
+          <span class="w-2.5 h-2.5 rounded-full bg-brand"></span>
+          Европейское качество • Армирование ≥ 1,4 мм
+        </div>
+      </div>
+
+      <!-- Сетка 4 профильных систем WDS с наглядным SVG-разрезом -->
+      <div id="profilesGrid" class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <!-- Заполняется скриптом -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== ВИДЫ ОКОН И КОНСТРУКЦИЙ (НОВЫЕ ФОТО) ==================== -->
+  <section id="products" class="py-16 sm:py-20 border-b border-line">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-2xl mb-12">
+        <div class="text-xs font-bold uppercase tracking-widest text-brand mb-2">Продукция собственного производства</div>
+        <h2 class="text-2xl sm:text-4xl font-black tracking-tight text-navy">Виды окон и решений для вашего дома</h2>
+        <p class="text-sm sm:text-base text-slateMuted mt-3">
+          Изготавливаем стандартные, фигурные, панорамные и параллельно-сдвижные конструкции для квартир, балконов, коттеджей и деревянных домов.
+        </p>
+      </div>
+
+      <div id="productsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Заполняется скриптом -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== ИНТЕРАКТИВНЫЙ ВИЗУАЛЬНЫЙ КАЛЬКУЛЯТОР ОКОН WDS ==================== -->
+  <section id="calculator" class="py-16 sm:py-20 bg-navy text-white">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-10">
+        <div class="text-xs font-bold uppercase tracking-widest text-sky-400 mb-2">Онлайн-расчёт</div>
+        <h2 class="text-2xl sm:text-4xl font-black tracking-tight">Узнайте стоимость Ваших окон из профиля WDS</h2>
+        <p class="text-sm text-slate-300 mt-2">
+          Выберите конфигурацию окна, профиль WDS и размеры — схема обновится мгновенно, а готовый расчёт можно сразу отправить в WhatsApp или на почту.
+        </p>
+      </div>
+
+      <div class="bg-slate-900/90 border border-white/10 rounded-3xl p-6 sm:p-10 shadow-2xl">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+
+          <!-- Левая колонка: интерактивный чертёж окна -->
+          <div class="lg:col-span-5 flex flex-col items-center justify-center bg-slate-950/70 rounded-2xl p-6 border border-white/10">
+            <div class="text-xs font-bold uppercase tracking-wider text-sky-400 mb-4" id="svgWindowLabel">Двухстворчатое окно</div>
+            <div id="windowPreviewSvg" class="w-full max-w-[280px] aspect-[4/3] flex items-center justify-center">
+              <!-- Генерируется динамически -->
+            </div>
+            <div class="mt-4 flex flex-wrap justify-center gap-3 text-xs text-slate-300">
+              <span class="px-2.5 py-1 rounded-lg bg-white/5 border border-white/10">Ширина: <strong id="dimW" class="text-white">1400 мм</strong></span>
+              <span class="px-2.5 py-1 rounded-lg bg-white/5 border border-white/10">Высота: <strong id="dimH" class="text-white">1400 мм</strong></span>
+            </div>
+          </div>
+
+          <!-- Правая колонка: параметры и расчёт -->
+          <form onsubmit="sendCalcToWhatsApp(event)" class="lg:col-span-7 space-y-5">
+            <!-- Тип конструкции -->
+            <div>
+              <label class="block text-xs font-bold uppercase tracking-wider text-slate-400 mb-2">Тип конструкции</label>
+              <div class="grid grid-cols-2 sm:grid-cols-4 gap-2">
+                <button type="button" onclick="setWinType('single')" data-wintype="single" class="win-type-btn py-2.5 px-3 rounded-xl text-xs font-bold border border-white/15 bg-white/5 text-slate-300 hover:bg-white/10 transition-colors">1 створка</button>
+                <button type="button" onclick="setWinType('double')" data-wintype="double" class="win-type-btn py-2.5 px-3 rounded-xl text-xs font-bold border border-sky-400 bg-brand text-white transition-colors">2 створки</button>
+                <button type="button" onclick="setWinType('triple')" data-wintype="triple" class="win-type-btn py-2.5 px-3 rounded-xl text-xs font-bold border border-white/15 bg-white/5 text-slate-300 hover:bg-white/10 transition-colors">3 створки</button>
+                <button type="button" onclick="setWinType('balcony')" data-wintype="balcony" class="win-type-btn py-2.5 px-3 rounded-xl text-xs font-bold border border-white/15 bg-white/5 text-slate-300 hover:bg-white/10 transition-colors">Балк. блок</button>
+              </div>
+            </div>
+
+            <!-- Профиль WDS и стеклопакет -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="calcProfile" class="block text-xs font-bold uppercase tracking-wider text-slate-400 mb-2">Профиль WDS</label>
+                <select id="calcProfile" onchange="recalcWindow()" class="w-full px-4 py-3 rounded-xl bg-slate-800 border border-white/15 text-sm font-semibold text-white focus:outline-none focus:border-sky-400">
+                  <option value="WDS 4 SERIES (4 камеры)">WDS 4 SERIES (4 камеры)</option>
+                  <option value="WDS 500 (5 камер)">WDS 500 (5 камер)</option>
+                  <option value="WDS 8 SERIES | 70 мм (6 камер)" selected>WDS 8 SERIES | 70 мм (6 камер)</option>
+                  <option value="WDS 8 SERIES | 82 мм (6 камер)">WDS 8 SERIES | 82 мм (6 камер)</option>
+                </select>
+              </div>
+              <div>
+                <label for="calcGlass" class="block text-xs font-bold uppercase tracking-wider text-slate-400 mb-2">Стеклопакет</label>
+                <select id="calcGlass" onchange="recalcWindow()" class="w-full px-4 py-3 rounded-xl bg-slate-800 border border-white/15 text-sm font-semibold text-white focus:outline-none focus:border-sky-400">
+                  <option value="2-камерный (3 стекла, стандарт)" selected>2-камерный (3 стекла)</option>
+                  <option value="Энергосберегающий «Тёплый дом»">Энергосберегающий «Тёплый дом»</option>
+                  <option value="Мультифункциональный (защита от солнца)">Мультифункциональный</option>
+                </select>
+              </div>
+            </div>
+
+            <!-- Ползунки размеров -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="winWidth" class="flex justify-between text-xs font-bold uppercase tracking-wider text-slate-400 mb-1.5">
+                  <span>Ширина</span>
+                  <span id="winWidthVal" class="text-white">1400 мм</span>
+                </label>
+                <input id="winWidth" type="range" min="600" max="2800" step="50" value="1400" oninput="recalcWindow()" class="w-full accent-sky-400 cursor-pointer" />
+              </div>
+              <div>
+                <label for="winHeight" class="flex justify-between text-xs font-bold uppercase tracking-wider text-slate-400 mb-1.5">
+                  <span>Высота</span>
+                  <span id="winHeightVal" class="text-white">1400 мм</span>
+                </label>
+                <input id="winHeight" type="range" min="800" max="2300" step="50" value="1400" oninput="recalcWindow()" class="w-full accent-sky-400 cursor-pointer" />
+              </div>
+            </div>
+
+            <!-- Доп. опции -->
+            <div class="flex flex-wrap gap-3 text-xs font-semibold">
+              <label class="inline-flex items-center gap-2 px-3 py-2 rounded-xl bg-white/5 border border-white/10 cursor-pointer">
+                <input id="optInstall" type="checkbox" checked onchange="recalcWindow()" class="accent-sky-400" />
+                <span>Монтаж по ГОСТу</span>
+              </label>
+              <label class="inline-flex items-center gap-2 px-3 py-2 rounded-xl bg-white/5 border border-white/10 cursor-pointer">
+                <input id="optSill" type="checkbox" checked onchange="recalcWindow()" class="accent-sky-400" />
+                <span>Подоконник и откосы</span>
+              </label>
+              <label class="inline-flex items-center gap-2 px-3 py-2 rounded-xl bg-white/5 border border-white/10 cursor-pointer">
+                <input id="optMosquito" type="checkbox" onchange="recalcWindow()" class="accent-sky-400" />
+                <span>Роллетная москитная сетка</span>
+              </label>
+            </div>
+
+            <!-- Итог и контакты -->
+            <div class="p-4 sm:p-5 rounded-2xl bg-gradient-to-r from-brand/20 to-warm/20 border border-white/15 flex flex-wrap items-center justify-between gap-4">
+              <div>
+                <div class="text-xs text-slate-300">Ориентировочная стоимость под ключ</div>
+                <div id="calcPriceOutput" class="text-2xl sm:text-3xl font-black text-white mt-0.5">от 18 500 ₽</div>
+              </div>
+              <div class="text-xs text-amber-300 font-semibold">Наличный и безналичный расчёт</div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <input id="calcPhone" type="tel" required placeholder="Ваш телефон*" class="px-4 py-3 rounded-xl bg-slate-800 border border-white/15 text-sm text-white placeholder-slate-400 focus:outline-none focus:border-sky-400" />
+              <input id="calcAddress" type="text" placeholder="Район Волгограда / адрес" class="px-4 py-3 rounded-xl bg-slate-800 border border-white/15 text-sm text-white placeholder-slate-400 focus:outline-none focus:border-sky-400" />
+            </div>
+
+            <div class="flex flex-col sm:flex-row gap-3">
+              <button type="submit" class="flex-1 py-3.5 px-6 rounded-xl bg-emerald-500 hover:bg-emerald-600 text-white font-bold text-sm sm:text-base transition-colors">
+                Отправить расчёт в WhatsApp
+              </button>
+              <button type="button" onclick="sendCalcToEmail()" class="py-3.5 px-6 rounded-xl bg-white/10 hover:bg-white/20 text-white font-bold text-sm sm:text-base transition-colors">
+                На почту oknadim2009@yandex.ru
+              </button>
+            </div>
+          </form>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== КАК МЫ РАБОТАЕМ (5 ЭТАПОВ) ==================== -->
+  <section id="process" class="py-16 sm:py-20 bg-surface border-b border-line">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <div class="text-xs font-bold uppercase tracking-widest text-brand mb-2">Прозрачный процесс</div>
+        <h2 class="text-2xl sm:text-4xl font-black tracking-tight text-navy">Как мы работаем</h2>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
+        <div class="p-6 rounded-2xl bg-ice border border-line space-y-2">
+          <div class="text-xs font-black text-brand">01</div>
+          <h3 class="font-extrabold text-navy">Консультация</h3>
+          <p class="text-xs text-slateMuted leading-relaxed">Подбираем профиль WDS и стеклопакет под ваши задачи и бюджет.</p>
+        </div>
+        <div class="p-6 rounded-2xl bg-ice border border-line space-y-2">
+          <div class="text-xs font-black text-brand">02</div>
+          <h3 class="font-extrabold text-navy">Замер</h3>
+          <p class="text-xs text-slateMuted leading-relaxed">Бесплатный выезд квалифицированного замерщика в любой район Волгограда.</p>
+        </div>
+        <div class="p-6 rounded-2xl bg-ice border border-line space-y-2">
+          <div class="text-xs font-black text-brand">03</div>
+          <h3 class="font-extrabold text-navy">Точный расчет</h3>
+          <p class="text-xs text-slateMuted leading-relaxed">Фиксируем полную стоимость конструкции, откосов, подоконников и монтажа.</p>
+        </div>
+        <div class="p-6 rounded-2xl bg-ice border border-line space-y-2">
+          <div class="text-xs font-black text-brand">04</div>
+          <h3 class="font-extrabold text-navy">Заключение договора</h3>
+          <p class="text-xs text-slateMuted leading-relaxed">Наличный или безналичный расчёт, официальная гарантия 5 лет.</p>
+        </div>
+        <div class="p-6 rounded-2xl bg-navy text-white space-y-2">
+          <div class="text-xs font-black text-sky-400">05</div>
+          <h3 class="font-extrabold text-white">Изготовление, монтаж</h3>
+          <p class="text-xs text-slate-300 leading-relaxed">Собственное производство и аккуратная установка по ГОСТу точно в срок.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== О КОМПАНИИ: СТАБИЛЬНО, НЕДОРОГО, ПРАКТИЧНО ==================== -->
+  <section class="py-16 sm:py-20 border-b border-line">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        <div class="lg:col-span-8 space-y-5">
+          <div class="text-xs font-bold uppercase tracking-widest text-brand">О компании «Окна Дим»</div>
+          <h2 class="text-2xl sm:text-4xl font-black tracking-tight text-navy">Современное производство окон в Волгограде</h2>
+          <p class="text-sm sm:text-base text-slateMuted leading-relaxed">
+            Сегодня «Окна Дим» — современное предприятие по изготовлению пластиковых окон в Волгограде. Продуманная стратегия развития, а также разные формы оплаты — наличный и безналичный расчет — позволят Вам заказать новые окна с комфортом и удобством.
+          </p>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-4 pt-2">
+            <div class="bg-surface p-6 rounded-2xl border border-line space-y-2">
+              <div class="text-sm font-black text-warm uppercase tracking-wide">Стабильно</div>
+              <p class="text-xs text-slateMuted leading-relaxed">
+                Давно работаем с профильными системами WDS. Мощное автоматизированное производство, накопленный опыт и много положительных отзывов покупателей.
+              </p>
+            </div>
+            <div class="bg-surface p-6 rounded-2xl border border-line space-y-2">
+              <div class="text-sm font-black text-warm uppercase tracking-wide">Недорого</div>
+              <p class="text-xs text-slateMuted leading-relaxed">
+                Грамотная организация собственного производства и долгосрочные отношения с поставщиками позволяют предлагать лучшие цены без экономии на качестве.
+              </p>
+            </div>
+            <div class="bg-surface p-6 rounded-2xl border border-line space-y-2">
+              <div class="text-sm font-black text-warm uppercase tracking-wide">Практично</div>
+              <p class="text-xs text-slateMuted leading-relaxed">
+                WDS — европейское качество по доступной цене: высокая звукоизоляция, энергоэффективность и жёсткий контроль на каждом этапе производства.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Боковая карточка: Программа «Тёплый дом» -->
+        <div class="lg:col-span-4 bg-gradient-to-br from-navy to-slate-800 text-white rounded-3xl p-7 sm:p-8 shadow-xl space-y-5">
+          <span class="inline-block px-3 py-1 rounded-full bg-warm text-white text-xs font-extrabold uppercase tracking-wider">Акция</span>
+          <h3 class="text-2xl font-black leading-snug">Экономия от 30% по программе «Тёплый дом»</h3>
+          <p class="text-sm text-slate-300 leading-relaxed">
+            Энергоэффективные 6-камерные окна WDS 8 Series сокращают теплопотери зимой и сохраняют прохладу волгоградским летом — экономьте на отоплении и кондиционировании.
+          </p>
+          <button type="button" onclick="openMeasureModal('Узнать про программу Тёплый дом')" class="w-full py-3.5 rounded-xl bg-white text-navy font-extrabold text-sm hover:bg-sky-200 transition-colors">
+            Узнать условия программы
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== ЧАСТО ЗАДАВАЕМЫЕ ВОПРОСЫ (ВСЕ 7 С САЙТА) ==================== -->
+  <section id="faq" class="py-16 sm:py-20 bg-surface border-b border-line">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-10">
+        <div class="text-xs font-bold uppercase tracking-widest text-brand mb-2">База знаний</div>
+        <h2 class="text-2xl sm:text-4xl font-black tracking-tight text-navy">Часто задаваемые вопросы</h2>
+      </div>
+
+      <div id="faqList" class="space-y-3">
+        <!-- Заполняется скриптом -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== КОНТАКТЫ И ОБРАТНЫЙ ЗВОНОК ==================== -->
+  <section id="contacts" class="py-16 sm:py-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+
+        <!-- Контакты -->
+        <div class="lg:col-span-6 bg-surface rounded-3xl p-7 sm:p-9 border border-line space-y-6">
+          <div>
+            <div class="text-xs font-bold uppercase tracking-widest text-brand mb-2">Свяжитесь с нами</div>
+            <h2 class="text-2xl sm:text-3xl font-black text-navy">Контакты «Окна Дим»</h2>
+            <p class="text-sm text-slateMuted mt-1">Мы работаем для Вашего комфорта и оправдываем доверие клиентов уже более 11 лет!</p>
+          </div>
+
+          <div class="space-y-3">
+            <!-- Телефон 1 -->
+            <div class="flex items-center justify-between gap-2 p-3 rounded-2xl bg-ice border border-line">
+              <div>
+                <div class="text-[11px] font-bold uppercase text-slateMuted">Основной телефон</div>
+                <a href="tel:+79377145500" class="text-lg font-black text-navy hover:text-brand transition-colors">8-937-714-5500</a>
+              </div>
+              <div class="flex gap-1.5">
+                <a href="tel:+79377145500" class="px-3 py-1.5 rounded-xl bg-brand text-white text-xs font-bold hover:bg-brandDark transition-colors">Позвонить</a>
+                <button type="button" onclick="copyText('8-937-714-5500')" class="px-2.5 py-1.5 rounded-xl bg-surface border border-line text-xs font-semibold hover:border-navy/40">Копир.</button>
+              </div>
+            </div>
+
+            <!-- Телефон 2 -->
+            <div class="flex items-center justify-between gap-2 p-3 rounded-2xl bg-ice border border-line">
+              <div>
+                <div class="text-[11px] font-bold uppercase text-slateMuted">Дополнительный телефон</div>
+                <a href="tel:+79173331222" class="text-lg font-black text-navy hover:text-brand transition-colors">8-917-333-1222</a>
+              </div>
+              <div class="flex gap-1.5">
+                <a href="tel:+79173331222" class="px-3 py-1.5 rounded-xl bg-navy text-white text-xs font-bold hover:bg-brand transition-colors">Позвонить</a>
+                <button type="button" onclick="copyText('8-917-333-1222')" class="px-2.5 py-1.5 rounded-xl bg-surface border border-line text-xs font-semibold hover:border-navy/40">Копир.</button>
+              </div>
+            </div>
+
+            <!-- Почта и Адрес -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <div class="p-3.5 rounded-2xl bg-ice border border-line">
+                <div class="text-[11px] font-bold uppercase text-slateMuted">Электронная почта</div>
+                <a href="mailto:oknadim2009@yandex.ru" class="text-sm font-bold text-brand hover:underline block mt-0.5 truncate">oknadim2009@yandex.ru</a>
+              </div>
+              <div class="p-3.5 rounded-2xl bg-ice border border-line">
+                <div class="text-[11px] font-bold uppercase text-slateMuted">График работы</div>
+                <div class="text-sm font-bold text-navy mt-0.5">Пн–Сб: 10:00–21:00</div>
+                <div class="text-xs text-slateMuted">Без выходных</div>
+              </div>
+            </div>
+
+            <div class="p-3.5 rounded-2xl bg-ice border border-line">
+              <div class="text-[11px] font-bold uppercase text-slateMuted">Юридический адрес</div>
+              <a href="https://yandex.ru/maps/?text=%D0%92%D0%BE%D0%BB%D0%B3%D0%BE%D0%B3%D1%80%D0%B0%D0%B4%2C%20%D1%83%D0%BB.%20%D0%AD%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BB%D0%B5%D1%81%D0%BE%D0%B2%D1%81%D0%BA%D0%B0%D1%8F%2013" target="_blank" rel="noopener noreferrer" class="text-sm font-bold text-navy hover:text-brand transition-colors inline-block mt-0.5">
+                400062, г. Волгоград, ул. Электролесовская, 13 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Форма заказа обратного звонка с выбором времени (как на оригинальном сайте) -->
+        <div class="lg:col-span-6 bg-navy text-white rounded-3xl p-7 sm:p-9 flex flex-col justify-between">
+          <div>
+            <div class="text-xs font-bold uppercase tracking-widest text-sky-400 mb-2">Обратный звонок</div>
+            <h3 class="text-2xl font-black mb-2">Перезвоним в удобное для вас время</h3>
+            <p class="text-sm text-slate-300 mb-6">Оставьте номер телефона — специалист проконсультирует по профилям WDS и запишет на бесплатный замер.</p>
+
+            <form onsubmit="submitCallbackForm(event)" class="space-y-4">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <input id="cbName" type="text" placeholder="Ваше имя" class="px-4 py-3 rounded-xl bg-slate-800 border border-white/15 text-sm text-white placeholder-slate-400 focus:outline-none focus:border-sky-400" />
+                <input id="cbPhone" type="tel" required placeholder="Ваш телефон*" class="px-4 py-3 rounded-xl bg-slate-800 border border-white/15 text-sm text-white placeholder-slate-400 focus:outline-none focus:border-sky-400" />
+              </div>
+
+              <div class="grid grid-cols-2 gap-3">
+                <div>
+                  <label for="cbDay" class="block text-[11px] font-bold uppercase text-slate-400 mb-1">День звонка</label>
+                  <select id="cbDay" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-800 border border-white/15 text-sm text-white focus:outline-none focus:border-sky-400">
+                    <option value="Сегодня">Сегодня</option>
+                    <option value="Понедельник">Понедельник</option>
+                    <option value="Вторник">Вторник</option>
+                    <option value="Среда">Среда</option>
+                    <option value="Четверг">Четверг</option>
+                    <option value="Пятница">Пятница</option>
+                    <option value="Суббота">Суббота</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="cbTime" class="block text-[11px] font-bold uppercase text-slate-400 mb-1">Время звонка</label>
+                  <select id="cbTime" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-800 border border-white/15 text-sm text-white focus:outline-none focus:border-sky-400">
+                    <option value="10:00">10:00</option>
+                    <option value="12:00">12:00</option>
+                    <option value="14:00">14:00</option>
+                    <option value="16:00">16:00</option>
+                    <option value="18:00">18:00</option>
+                    <option value="20:00">20:00</option>
+                  </select>
+                </div>
+              </div>
+
+              <button type="submit" class="w-full py-3.5 rounded-xl bg-warm hover:bg-warmDark text-white font-bold text-sm sm:text-base transition-colors shadow-lg">
+                Заказать обратный звонок
+              </button>
+              <p class="text-[11px] text-slate-400 text-center">Нажимая кнопку, вы соглашаетесь на обработку персональных данных.</p>
+            </form>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== ФУТЕР ==================== -->
+  <footer class="bg-navy text-slate-400 border-t border-white/10 pb-20 sm:pb-0">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
+      <div>© 2026 Пластиковые окна ДИМ • г. Волгоград, ул. Электролесовская, 13</div>
+      <div class="flex flex-wrap items-center gap-4">
+        <a href="tel:+79377145500" class="hover:text-white transition-colors">8-937-714-5500</a>
+        <a href="tel:+79173331222" class="hover:text-white transition-colors">8-917-333-1222</a>
+        <a href="mailto:oknadim2009@yandex.ru" class="hover:text-white transition-colors">oknadim2009@yandex.ru</a>
+        <a href="https://wa.me/79377145500" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:text-emerald-300 font-bold">WhatsApp</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Мобильная нижняя панель быстрого действия -->
+  <div class="sm:hidden fixed bottom-0 inset-x-0 z-40 bg-surface/95 backdrop-blur-md border-t border-line px-3 py-2.5 flex items-center gap-2 shadow-lg">
+    <a href="tel:+79377145500" class="flex-1 py-2.5 rounded-xl bg-navy text-white text-center text-xs font-extrabold">📞 Позвонить</a>
+    <a href="https://wa.me/79377145500" target="_blank" rel="noopener noreferrer" class="flex-1 py-2.5 rounded-xl bg-emerald-500 text-white text-center text-xs font-extrabold">WhatsApp</a>
+    <a href="#calculator" class="px-3.5 py-2.5 rounded-xl bg-warm text-white text-center text-xs font-extrabold">Расчёт</a>
+  </div>
+
+  <!-- Модальное окно записи на замер -->
+  <div id="measureModal" class="fixed inset-0 z-50 hidden bg-navy/70 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-surface rounded-3xl max-w-md w-full p-7 border border-line shadow-2xl">
+      <div class="flex items-center justify-between mb-3">
+        <h3 id="measureModalTitle" class="text-xl font-black text-navy">Записаться на замер</h3>
+        <button type="button" onclick="closeMeasureModal()" class="p-2 rounded-xl hover:bg-ice text-slateMuted">✕</button>
+      </div>
+      <p class="text-xs text-slateMuted mb-5">Выезд специалиста по Волгограду бесплатный при заказе окон WDS.</p>
+      <form onsubmit="submitMeasureModal(event)" class="space-y-3.5">
+        <input id="mmPhone" type="tel" required placeholder="Ваш телефон*" class="w-full px-4 py-3 rounded-xl bg-ice border border-line text-sm focus:outline-none focus:border-brand" />
+        <input id="mmAddress" type="text" placeholder="Адрес объекта в Волгограде" class="w-full px-4 py-3 rounded-xl bg-ice border border-line text-sm focus:outline-none focus:border-brand" />
+        <button type="submit" class="w-full py-3.5 rounded-xl bg-warm hover:bg-warmDark text-white font-bold text-sm transition-colors">
+          Отправить заявку в WhatsApp
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Toast уведомление -->
+  <div id="toast" class="fixed bottom-20 sm:bottom-5 right-5 z-50 hidden bg-navy text-white px-5 py-3.5 rounded-2xl shadow-xl border border-white/10 text-sm font-semibold"></div>
+
+  <!-- ==================== СКРИПТЫ ==================== -->
+  <script>
+    // 1. ДАННЫЕ 4 ПРОФИЛЬНЫХ СИСТЕМ WDS С ИНЖЕНЕРНОЙ SVG-СХЕМОЙ РАЗРЕЗА
+    const wdsProfiles = [
+      {
+        id: 'wds-8-82',
+        name: '6-камерная система WDS 8 SERIES | 80 мм',
+        badge: 'Максимум тепла • Флагман',
+        chambers: 6,
+        depth: '82 мм',
+        seals: '3 контура',
+        highlight: true,
+        points: [
+          'Количество камер в раме и створке увеличено до 6, что значительно увеличивает теплосберегающие возможности оконного профиля.',
+          'Монтажная глубина увеличена до 82 мм, что обеспечивает наивысший уровень теплоизоляции.',
+        ],
+        calcValue: 'WDS 8 SERIES | 82 мм (6 камер)',
+      },
+      {
+        id: 'wds-8-70',
+        name: '6-камерная система WDS 8 SERIES | 70 мм',
+        badge: 'Хит продаж • Оптимум',
+        chambers: 6,
+        depth: '70 мм',
+        seals: '2 контура',
+        highlight: false,
+        points: [
+          '6 камер в раме и створке для большей энергоэффективности.',
+          'Монтажная глубина 70 мм обеспечивает стабильность и функциональность конструкции.',
+          'Ширина наплава 17 мм повышает сопротивление к ветровым нагрузкам.',
+        ],
+        calcValue: 'WDS 8 SERIES | 70 мм (6 камер)',
+      },
+      {
+        id: 'wds-500',
+        name: '5-камерная система WDS 500',
+        badge: 'Тишина и комфорт',
+        chambers: 5,
+        depth: '70 мм',
+        seals: '2 контура',
+        highlight: false,
+        points: [
+          '5-камерные профильные системы обеспечивают хорошую тепло- и звукоизоляцию.',
+          'Возможность установки двух- и трёхкамерных стеклопакетов для лучшей теплоизоляции и надёжного крепления.',
+        ],
+        calcValue: 'WDS 500 (5 камер)',
+      },
+      {
+        id: 'wds-4',
+        name: '4-камерная система WDS 4 SERIES',
+        badge: 'Класс А • Для окон и дверей',
+        chambers: 4,
+        depth: '60 мм',
+        seals: '2 контура',
+        highlight: false,
+        points: [
+          'Профильная система класса А.',
+          'Толщина внешней стенки — 3 мм для улучшения статических и теплоизоляционных показателей.',
+          'Увеличенная высота створки идеальна для двери благодаря замечательной прочности.',
+        ],
+        calcValue: 'WDS 4 SERIES (4 камеры)',
+      },
+    ];
+
+    // Генератор наглядной SVG-схемы поперечного разреза профиля ПВХ
+    function buildProfileCrossSectionSvg(chambers, depthLabel) {
+      const cells = Array.from({ length: chambers }, (_, i) => {
+        const w = 132 / chambers;
+        const x = 14 + i * w;
+        const isSteel = i === Math.floor(chambers / 2);
+        return `
+          <rect x="${x.toFixed(1)}" y="52" width="${(w - 3).toFixed(1)}" height="54" rx="2" fill="${isSteel ? '#CBD5E1' : '#EFF6FF'}" stroke="${isSteel ? '#475569' : '#93C5FD'}" stroke-width="${isSteel ? '2' : '1.2'}" />
+          ${isSteel ? `<rect x="${(x + 3).toFixed(1)}" y="58" width="${(w - 9).toFixed(1)}" height="42" rx="1" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="3 2" />` : ''}
+        `;
+      }).join('');
+
+      return `
+        <svg viewBox="0 0 220 140" class="w-full h-36 select-none" aria-label="Схема профиля ${chambers} камер">
+          <!-- Внешняя рамка ПВХ профиля -->
+          <rect x="10" y="44" width="140" height="70" rx="6" fill="#FFFFFF" stroke="#0F172A" stroke-width="2.5" />
+          ${cells}
+          <!-- Стеклопакет (3 стекла) -->
+          <rect x="150" y="14" width="56" height="62" rx="4" fill="#E0F2FE" stroke="#0284C7" stroke-width="2" />
+          <line x1="168" y1="14" x2="168" y2="76" stroke="#0284C7" stroke-width="1.5" />
+          <line x1="188" y1="14" x2="188" y2="76" stroke="#0284C7" stroke-width="1.5" />
+          <!-- Уплотнители -->
+          <circle cx="150" cy="48" r="3.5" fill="#0F172A" />
+          <circle cx="150" cy="72" r="3.5" fill="#0F172A" />
+          <!-- Размерная линия глубины -->
+          <line x1="10" y1="128" x2="150" y2="128" stroke="#EA580C" stroke-width="2" />
+          <circle cx="10" cy="128" r="2.5" fill="#EA580C" />
+          <circle cx="150" cy="128" r="2.5" fill="#EA580C" />
+          <text x="80" y="123" text-anchor="middle" fill="#0F172A" font-size="11" font-weight="800">${depthLabel} • ${chambers} камер</text>
+          <text x="178" y="92" text-anchor="middle" fill="#0284C7" font-size="9" font-weight="700">Стеклопакет</text>
+        </svg>
+      `;
+    }
+
+    function renderProfiles() {
+      const grid = document.getElementById('profilesGrid');
+      grid.innerHTML = wdsProfiles.map((p) => `
+        <article class="rounded-3xl p-6 sm:p-7 border ${p.highlight ? 'border-brand bg-sky-50/40 shadow-md' : 'border-line bg-ice/60'} flex flex-col justify-between gap-5">
+          <div>
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+              <span class="px-3 py-1 rounded-full text-xs font-extrabold ${p.highlight ? 'bg-brand text-white' : 'bg-surface border border-line text-navy'}">${p.badge}</span>
+              <span class="text-xs font-bold text-slateMuted">Глубина ${p.depth} • ${p.seals}</span>
+            </div>
+
+            <h3 class="text-lg sm:text-xl font-black text-navy mb-4">${p.name}</h3>
+
+            <!-- Инженерная схема разреза -->
+            <div class="bg-surface rounded-2xl p-3 border border-line mb-4">
+              ${buildProfileCrossSectionSvg(p.chambers, p.depth)}
+            </div>
+
+            <ul class="space-y-2 text-sm text-slateMuted">
+              ${p.points.map((pt) => `<li class="flex items-start gap-2"><span class="text-brand font-bold mt-0.5">•</span><span>${pt}</span></li>`).join('')}
+            </ul>
+          </div>
+
+          <div class="pt-4 border-t border-line flex items-center justify-between gap-3">
+            <button type="button" onclick="selectProfileInCalc('${p.calcValue}')" class="px-4 py-2.5 rounded-xl bg-navy text-white text-xs font-bold hover:bg-brand transition-colors">
+              Рассчитать в этом профиле →
+            </button>
+            <button type="button" onclick="openMeasureModal('Замер под ${p.name}')" class="text-xs font-bold text-brand hover:underline">
+              Заказать замер
+            </button>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    // 2. ВИДЫ ОКОН И ОСТЕКЛЕНИЯ (С НОВЫМИ ФОТОГРАФИЯМИ ПО СОДЕРЖАНИЮ)
+    const productTypes = [
+      {
+        title: 'Окна ПВХ в Волгограде',
+        tag: 'Квартиры и дома',
+        desc: 'Классические, поворотно-откидные и фигурные металлопластиковые окна WDS с надёжной фурнитурой и шумоизоляцией.',
+        img: 'https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=800&q=80',
+        winType: 'double',
+      },
+      {
+        title: 'Параллельно-сдвижные окна ПВХ',
+        tag: 'Портальные системы',
+        desc: 'Экономят пространство при открывании, пропускают максимум естественного света — идеально для террас, кухонь и выходов на лоджию.',
+        img: 'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=800&q=80',
+        winType: 'triple',
+      },
+      {
+        title: 'Балконы и лоджии',
+        tag: 'Тёплое, холодное, панорамное',
+        desc: 'Холодное алюминиевое, тёплое многокамерное ПВХ, французское панорамное остекление от пола до потолка и остекление с выносом (+25–30 см).',
+        img: 'https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=800&q=80',
+        winType: 'balcony',
+      },
+      {
+        title: 'Остекление коттеджей',
+        tag: 'Включая деревянные дома',
+        desc: 'Профили WDS с ламинацией под текстуру древесины любых пород, энергосберегающие пакеты и монтаж с учётом усадки сруба.',
+        img: 'https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=800&q=80',
+        winType: 'triple',
+      },
+      {
+        title: 'Металлопластиковые двери',
+        tag: 'Балконные, входные, офисные',
+        desc: 'Усиленный профиль WDS 4 Series с увеличенной высотой створки и стальным армированием для высокой прочности и долговечности.',
+        img: 'https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?auto=format&fit=crop&w=800&q=80',
+        winType: 'balcony',
+      },
+      {
+        title: 'Роллетные москитные сетки',
+        tag: 'Удобная защита от насекомых',
+        desc: 'Сворачиваются в компактный короб одним движением, не требуют снятия на зиму и подходят к любым окнам и дверям ПВХ.',
+        img: 'https://images.unsplash.com/photo-1505691938895-1758d7feb511?auto=format&fit=crop&w=800&q=80',
+        winType: 'single',
+      },
+    ];
+
+    function renderProducts() {
+      const grid = document.getElementById('productsGrid');
+      grid.innerHTML = productTypes.map((item) => `
+        <article class="group bg-surface rounded-3xl overflow-hidden border border-line hover:border-brand/40 transition-all shadow-sm flex flex-col justify-between">
+          <div>
+            <div class="relative aspect-[4/3] bg-navy overflow-hidden">
+              <img src="${item.img}" alt="${item.title}" loading="lazy" onerror="handleOknaImgError(this)" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+              <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-navy/80 backdrop-blur-sm text-white text-[11px] font-bold">${item.tag}</span>
+            </div>
+            <div class="p-6">
+              <h3 class="text-lg font-extrabold text-navy mb-2">${item.title}</h3>
+              <p class="text-sm text-slateMuted leading-relaxed">${item.desc}</p>
+            </div>
+          </div>
+          <div class="px-6 pb-6">
+            <button type="button" onclick="setWinType('${item.winType}', true)" class="w-full py-2.5 rounded-xl bg-ice border border-line text-navy font-bold text-sm group-hover:bg-brand group-hover:text-white group-hover:border-brand transition-colors">
+              Рассчитать стоимость
+            </button>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    // 3. ВСЕ 7 ВОПРОСОВ FAQ С ОРИГИНАЛЬНОГО САЙТА
+    const faqItems = [
+      {
+        q: 'Сколько стоит квадратный метр пластиковых окон WDS в Волгограде?',
+        a: 'Окна ПВХ — это не просто квадратные метры пластика, а сложная конструкция из многих компонентов. Чтобы узнать точную стоимость, нужно учитывать профиль, стеклопакет, фурнитуру, способ открывания и размеры — даже незначительные дополнительные элементы или нестандартные габариты могут менять цену на 10–20%.',
+      },
+      {
+        q: 'Из чего складывается стоимость окон?',
+        a: 'На цену влияют 7 факторов: 1) Профиль ПВХ (бренд WDS гарантирует качественное сырьё и геометрию); 2) Стеклопакет (в стандарте 2-камерный — 3 стекла, плюс опции энергосбережения и шумоизоляции); 3) Монтаж по ГОСТу; 4) Стальное оцинкованное армирование толщиной от 1,4 мм; 5) Ручки, фурнитура и уплотнители; 6) Откосы и подоконники; 7) Функциональность створок и нестандартные формы.',
+      },
+      {
+        q: 'Возможна ли установка пластиковых окон в деревянный дом?',
+        a: 'Да, с учётом особенностей древесины давать усадку. Монтаж в деревянный дом важно доверять опытным профессионалам — тогда конструкция прослужит долгие годы без деформации. Профили WDS доступны с ламинацией под текстуру древесины любых цветов и пород.',
+      },
+      {
+        q: 'Какие существуют способы остекления балконов и лоджий?',
+        a: 'Холодное алюминиевое (защита от пыли и осадков, возможно безрамное), тёплое остекление многокамерными профилями ПВХ (чтобы объединить лоджию с комнатой), французское панорамное остекление от пола до потолка, а также остекление с выносом для увеличения пространства на 25–30 см.',
+      },
+      {
+        q: 'Кому доверить замеры?',
+        a: 'Квалифицированному специалисту по замеру металлопластиковых конструкций. При заказе окон WDS и монтажа у нас замерщик приезжает бесплатно и учитывает все нюансы проёма, отливов и подоконников, чтобы исключить щели и зазоры.',
+      },
+      {
+        q: 'Кому доверить монтаж?',
+        a: 'Монтаж — это то, на чём точно не стоит экономить. Установка окна ПВХ требует профессионального инструмента, навыков и соблюдения ГОСТа — только грамотные специалисты гарантируют безупречную точность и долгий срок службы.',
+      },
+      {
+        q: 'Много ли мусора остается в результате монтажа окон ПВХ?',
+        a: 'Будем честны — строительная пыль и старые рамы остаются. Мы рекомендуем освободить подоконник, снять занавески и накрыть мебель плёнкой. Весь крупный строительный мусор наши установщики соберут в мешки.',
+      },
+    ];
+
+    function renderFaq() {
+      const list = document.getElementById('faqList');
+      list.innerHTML = faqItems.map((item, idx) => `
+        <div class="rounded-2xl border border-line bg-ice/60 overflow-hidden">
+          <button type="button" onclick="toggleFaq(${idx})" class="w-full px-5 py-4 text-left flex items-center justify-between gap-4 font-bold text-sm sm:text-base text-navy hover:bg-ice transition-colors">
+            <span>${item.q}</span>
+            <span id="faqIcon-${idx}" class="text-brand text-xl leading-none shrink-0 transition-transform">${idx === 0 ? '−' : '+'}</span>
+          </button>
+          <div id="faqBody-${idx}" class="${idx === 0 ? 'block' : 'hidden'} px-5 pb-4 text-sm text-slateMuted leading-relaxed border-t border-line/60 pt-3 bg-surface">
+            ${item.a}
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function toggleFaq(idx) {
+      const body = document.getElementById(`faqBody-${idx}`);
+      const icon = document.getElementById(`faqIcon-${idx}`);
+      const isHidden = body.classList.contains('hidden');
+      body.classList.toggle('hidden', !isHidden);
+      icon.textContent = isHidden ? '−' : '+';
+    }
+
+    // 4. ВИЗУАЛЬНЫЙ КАЛЬКУЛЯТОР ОКОН
+    let currentWinType = 'double';
+
+    const winTypeConfig = {
+      single: { label: 'Одностворчатое окно', defaultW: 900, defaultH: 1400, mult: 1.0 },
+      double: { label: 'Двухстворчатое окно', defaultW: 1400, defaultH: 1400, mult: 1.25 },
+      triple: { label: 'Трёхстворчатое окно', defaultW: 2100, defaultH: 1400, mult: 1.5 },
+      balcony: { label: 'Балконный блок (окно + дверь)', defaultW: 2100, defaultH: 2150, mult: 1.65 },
+    };
+
+    function renderWindowSvg(type) {
+      const wrap = document.getElementById('windowPreviewSvg');
+      let inner = '';
+      if (type === 'single') {
+        inner = `
+          <rect x="65" y="15" width="110" height="150" rx="4" fill="#FFFFFF" stroke="#94A3B8" stroke-width="4" />
+          <rect x="75" y="25" width="90" height="130" fill="#BAE6FD" stroke="#0284C7" stroke-width="2" />
+          <polyline points="75,25 165,90 75,155" fill="none" stroke="#0369A1" stroke-width="1.5" stroke-dasharray="5 4" />
+          <polyline points="75,155 120,25 165,155" fill="none" stroke="#0369A1" stroke-width="1.5" stroke-dasharray="5 4" />
+          <rect x="157" y="82" width="4" height="16" rx="2" fill="#0F172A" />
+        `;
+      } else if (type === 'double') {
+        inner = `
+          <rect x="30" y="15" width="180" height="150" rx="4" fill="#FFFFFF" stroke="#94A3B8" stroke-width="4" />
+          <rect x="40" y="25" width="76" height="130" fill="#BAE6FD" stroke="#0284C7" stroke-width="2" />
+          <rect x="124" y="25" width="76" height="130" fill="#BAE6FD" stroke="#0284C7" stroke-width="2" />
+          <polyline points="200,25 124,90 200,155" fill="none" stroke="#0369A1" stroke-width="1.5" stroke-dasharray="5 4" />
+          <polyline points="124,155 162,25 200,155" fill="none" stroke="#0369A1" stroke-width="1.5" stroke-dasharray="5 4" />
+          <rect x="128" y="82" width="4" height="16" rx="2" fill="#0F172A" />
+        `;
+      } else if (type === 'triple') {
+        inner = `
+          <rect x="12" y="15" width="216" height="150" rx="4" fill="#FFFFFF" stroke="#94A3B8" stroke-width="4" />
+          <rect x="20" y="25" width="62" height="130" fill="#BAE6FD" stroke="#0284C7" stroke-width="2" />
+          <rect x="89" y="25" width="62" height="130" fill="#BAE6FD" stroke="#0284C7" stroke-width="2" />
+          <rect x="158" y="25" width="62" height="130" fill="#BAE6FD" stroke="#0284C7" stroke-width="2" />
+          <polyline points="89,25 151,90 89,155" fill="none" stroke="#0369A1" stroke-width="1.5" stroke-dasharray="5 4" />
+          <polyline points="89,155 120,25 151,155" fill="none" stroke="#0369A1" stroke-width="1.5" stroke-dasharray="5 4" />
+          <rect x="144" y="82" width="4" height="16" rx="2" fill="#0F172A" />
+        `;
+      } else {
+        inner = `
+          <rect x="25" y="10" width="115" height="110" rx="3" fill="#FFFFFF" stroke="#94A3B8" stroke-width="3.5" />
+          <rect x="33" y="18" width="99" height="94" fill="#BAE6FD" stroke="#0284C7" stroke-width="2" />
+          <rect x="140" y="10" width="75" height="165" rx="3" fill="#FFFFFF" stroke="#94A3B8" stroke-width="3.5" />
+          <rect x="148" y="18" width="59" height="94" fill="#BAE6FD" stroke="#0284C7" stroke-width="2" />
+          <rect x="148" y="118" width="59" height="49" fill="#E2E8F0" stroke="#94A3B8" stroke-width="1.5" />
+          <polyline points="207,18 148,92 207,167" fill="none" stroke="#0369A1" stroke-width="1.5" stroke-dasharray="5 4" />
+          <rect x="152" y="92" width="4" height="16" rx="2" fill="#0F172A" />
+        `;
+      }
+      wrap.innerHTML = `<svg viewBox="0 0 240 185" class="w-full h-full drop-shadow-xl">${inner}</svg>`;
+    }
+
+    function setWinType(type, shouldScroll = false) {
+      currentWinType = type;
+      const cfg = winTypeConfig[type];
+      document.getElementById('svgWindowLabel').textContent = cfg.label;
+      document.getElementById('winWidth').value = cfg.defaultW;
+      document.getElementById('winHeight').value = cfg.defaultH;
+
+      document.querySelectorAll('.win-type-btn').forEach((btn) => {
+        const active = btn.getAttribute('data-wintype') === type;
+        btn.classList.toggle('bg-brand', active);
+        btn.classList.toggle('text-white', active);
+        btn.classList.toggle('border-sky-400', active);
+        btn.classList.toggle('bg-white/5', !active);
+        btn.classList.toggle('text-slate-300', !active);
+        btn.classList.toggle('border-white/15', !active);
+      });
+
+      renderWindowSvg(type);
+      recalcWindow();
+      if (shouldScroll) {
+        document.getElementById('calculator').scrollIntoView({ behavior: 'smooth' });
+      }
+    }
+
+    function selectProfileInCalc(val) {
+      const sel = document.getElementById('calcProfile');
+      sel.value = val;
+      recalcWindow();
+      document.getElementById('calculator').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function recalcWindow() {
+      const w = parseInt(document.getElementById('winWidth').value, 10) || 1400;
+      const h = parseInt(document.getElementById('winHeight').value, 10) || 1400;
+      document.getElementById('winWidthVal').textContent = `${w} мм`;
+      document.getElementById('winHeightVal').textContent = `${h} мм`;
+      document.getElementById('dimW').textContent = `${w} мм`;
+      document.getElementById('dimH').textContent = `${h} мм`;
+
+      const area = (w / 1000) * (h / 1000);
+      const profile = document.getElementById('calcProfile').value;
+      const glass = document.getElementById('calcGlass').value;
+
+      let rate = 6800;
+      if (profile.includes('500')) rate = 7600;
+      if (profile.includes('70 мм')) rate = 8600;
+      if (profile.includes('82 мм')) rate = 9800;
+
+      if (glass.includes('Тёплый дом')) rate += 900;
+      if (glass.includes('Мультифункциональный')) rate += 1300;
+
+      let total = area * rate * (winTypeConfig[currentWinType]?.mult || 1.2);
+      if (document.getElementById('optInstall').checked) total += 3500;
+      if (document.getElementById('optSill').checked) total += 2800;
+      if (document.getElementById('optMosquito').checked) total += 2400;
+
+      const rounded = Math.round(total / 500) * 500;
+      document.getElementById('calcPriceOutput').textContent = `от ${rounded.toLocaleString('ru-RU')} ₽`;
+    }
+
+    function buildCalcMessage() {
+      const cfg = winTypeConfig[currentWinType];
+      const w = document.getElementById('winWidth').value;
+      const h = document.getElementById('winHeight').value;
+      const profile = document.getElementById('calcProfile').value;
+      const glass = document.getElementById('calcGlass').value;
+      const price = document.getElementById('calcPriceOutput').textContent;
+      const phone = document.getElementById('calcPhone').value.trim() || 'не указан';
+      const addr = document.getElementById('calcAddress').value.trim() || 'Волгоград';
+      const opts = [
+        document.getElementById('optInstall').checked ? 'Монтаж по ГОСТу' : '',
+        document.getElementById('optSill').checked ? 'Подоконник и откосы' : '',
+        document.getElementById('optMosquito').checked ? 'Роллетная москитная сетка' : '',
+      ].filter(Boolean).join(', ') || 'Без доп. опций';
+
+      return `Здравствуйте! Расчёт окна с сайта «Окна Дим»:\nТип: ${cfg.label}\nРазмеры: ${w}x${h} мм\nПрофиль: ${profile}\nСтеклопакет: ${glass}\nОпции: ${opts}\nОриентировочно: ${price}\nТелефон: ${phone}\nАдрес: ${addr}`;
+    }
+
+    function sendCalcToWhatsApp(e) {
+      e.preventDefault();
+      const text = encodeURIComponent(buildCalcMessage());
+      showToast('Открываем WhatsApp с готовым расчётом...');
+      window.open(`https://wa.me/79377145500?text=${text}`, '_blank', 'noopener,noreferrer');
+    }
+
+    function sendCalcToEmail() {
+      const subject = encodeURIComponent('Заявка на расчёт окон WDS — Окна Дим');
+      const body = encodeURIComponent(buildCalcMessage());
+      showToast('Открываем почтовый клиент...');
+      window.location.href = `mailto:oknadim2009@yandex.ru?subject=${subject}&body=${body}`;
+    }
+
+    // 5. МОДАЛКИ, ОБРАТНЫЙ ЗВОНОК, МЕНЮ И КОПИРОВАНИЕ
+    let measureTopic = 'Записаться на замер';
+    let toastTimer = null;
+
+    function openMeasureModal(title) {
+      measureTopic = title || 'Записаться на замер';
+      document.getElementById('measureModalTitle').textContent = measureTopic;
+      document.getElementById('measureModal').classList.remove('hidden');
+    }
+
+    function closeMeasureModal() {
+      document.getElementById('measureModal').classList.add('hidden');
+    }
+
+    function submitMeasureModal(e) {
+      e.preventDefault();
+      const phone = document.getElementById('mmPhone').value.trim();
+      const addr = document.getElementById('mmAddress').value.trim() || 'Волгоград';
+      const text = encodeURIComponent(`Здравствуйте! ${measureTopic}.\nТелефон: ${phone}\nАдрес: ${addr}`);
+      closeMeasureModal();
+      e.target.reset();
+      showToast('Заявка сформирована — открываем WhatsApp...');
+      window.open(`https://wa.me/79377145500?text=${text}`, '_blank', 'noopener,noreferrer');
+    }
+
+    function submitCallbackForm(e) {
+      e.preventDefault();
+      const name = document.getElementById('cbName').value.trim() || 'Клиент';
+      const phone = document.getElementById('cbPhone').value.trim();
+      const day = document.getElementById('cbDay').value;
+      const time = document.getElementById('cbTime').value;
+      const text = encodeURIComponent(`Здравствуйте! Заказ обратного звонка с сайта «Окна Дим».\nИмя: ${name}\nТелефон: ${phone}\nУдобное время: ${day}, ${time}`);
+      e.target.reset();
+      showToast('Заявка на звонок отправлена!');
+      window.open(`https://wa.me/79377145500?text=${text}`, '_blank', 'noopener,noreferrer');
+    }
+
+    function toggleMobileMenu(force) {
+      const el = document.getElementById('mobileMenu');
+      el.classList.toggle('hidden', typeof force === 'boolean' ? !force : undefined);
+    }
+
+    function copyText(val) {
+      try {
+        const ta = document.createElement('textarea');
+        ta.value = val;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+        showToast(`Скопировано: ${val}`);
+      } catch (err) {
+        showToast(val);
+      }
+    }
+
+    function showToast(msg) {
+      const el = document.getElementById('toast');
+      el.textContent = msg;
+      el.classList.remove('hidden');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => el.classList.add('hidden'), 3200);
+    }
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeMeasureModal();
+    });
+
+    window.addEventListener('DOMContentLoaded', () => {
+      renderProfiles();
+      renderProducts();
+      renderFaq();
+      setWinType('double');
+    });
+  </script>
+</body>
+</html>
