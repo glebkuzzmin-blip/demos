@@ -1,0 +1,1057 @@
+<!DOCTYPE html>
+<html lang="ru" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ЧПОУ «Автошкола Формула» — Обучение на права категории «B» в Волгограде</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+          colors: {
+            burgundy: '#4A0E1C',
+            burgundyDeep: '#2D0610',
+            burgundyLight: '#6B162B',
+            cream: '#FFFFFF',
+            surface: '#FFFFFF',
+            ink: '#000000',
+            muted: '#1F1F1F',
+            line: '#E6D8DC',
+          },
+          boxShadow: {
+            burgundy: '0 20px 45px -12px rgba(74, 14, 28, 0.25)',
+          },
+        },
+      },
+    };
+  </script>
+
+  <script>
+    // Единый обработчик ошибок для всех фото с сайта formulvolg.ucoz.ru и запасных источников
+    window.handleFormulaMediaError = function (img) {
+      try {
+        if (!img) return;
+        const altSrc = img.getAttribute('data-alt-src');
+        if (altSrc && img.getAttribute('data-tried-alt') !== '1') {
+          img.setAttribute('data-tried-alt', '1');
+          img.src = altSrc;
+          return;
+        }
+        const httpSrc = img.getAttribute('data-http-src');
+        if (httpSrc && img.getAttribute('data-tried-http') !== '1') {
+          img.setAttribute('data-tried-http', '1');
+          img.src = httpSrc;
+          return;
+        }
+        if (img.getAttribute('data-fallback') === '1') return;
+        img.setAttribute('data-fallback', '1');
+        const label = encodeURIComponent(img.getAttribute('alt') || 'Автошкола Формула');
+        img.src = `https://placehold.co/900x600/FFFFFF/4A0E1C?text=${label}`;
+      } catch (e) {
+        console.error('Ошибка загрузки фото:', e);
+      }
+    };
+  </script>
+</head>
+<body class="bg-white text-black font-sans antialiased selection:bg-burgundy selection:text-white overflow-x-hidden">
+
+  <!-- ==================== БОРДОВАЯ ШАПКА ==================== -->
+  <header class="sticky top-0 z-40 bg-burgundy/95 backdrop-blur-md text-white border-b border-white/10 shadow-lg">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 md:h-20 gap-3">
+
+        <!-- Логотип -->
+        <a href="#top" class="flex items-center gap-3 group min-w-0">
+          <div class="w-10 h-10 rounded-xl bg-white text-burgundyDeep flex items-center justify-center font-black text-lg tracking-tight group-hover:bg-rose-100 transition-colors shrink-0">
+            Ф
+          </div>
+          <div class="leading-tight min-w-0">
+            <div class="font-extrabold text-sm sm:text-base tracking-tight text-white truncate">ЧПОУ «АВТОШКОЛА ФОРМУЛА»</div>
+            <div class="text-xs text-rose-100/90 hidden sm:block truncate">Категория «B» • Волгоград, пр-т Университетский, 88</div>
+          </div>
+        </a>
+
+        <!-- Навигация Desktop -->
+        <nav class="hidden lg:flex items-center gap-1 text-sm font-semibold text-rose-100/95 whitespace-nowrap">
+          <a href="#about" class="px-3 py-2 rounded-lg hover:bg-white/10 hover:text-white transition-colors">О школе</a>
+          <a href="#promos" class="px-3 py-2 rounded-lg hover:bg-white/10 hover:text-white transition-colors">Акции</a>
+          <a href="#program" class="px-3 py-2 rounded-lg hover:bg-white/10 hover:text-white transition-colors">Обучение и автодром</a>
+          <a href="#gallery" class="px-3 py-2 rounded-lg hover:bg-white/10 hover:text-white transition-colors">Фотоальбом</a>
+          <a href="#calculator" class="px-3 py-2 rounded-lg hover:bg-white/10 hover:text-white transition-colors">Калькулятор</a>
+          <a href="#docs" class="px-3 py-2 rounded-lg hover:bg-white/10 hover:text-white transition-colors">Сведения</a>
+        </nav>
+
+        <!-- Телефон и CTA -->
+        <div class="flex items-center gap-2 shrink-0">
+          <a href="tel:+79064080292" class="hidden md:inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-white/10 hover:bg-white/15 text-xs sm:text-sm font-bold text-white transition-colors whitespace-nowrap">
+            <span>8 (906) 408-02-92</span>
+          </a>
+          <button type="button" onclick="openModal('Запись на обучение (категория «B»)')" class="hidden sm:inline-flex px-4 py-2.5 rounded-xl bg-white text-burgundyDeep text-xs sm:text-sm font-extrabold hover:bg-rose-100 transition-colors shadow-sm whitespace-nowrap">
+            Записаться
+          </button>
+          <a href="tel:+79064080292" aria-label="Позвонить" class="sm:hidden p-2.5 rounded-xl bg-white text-burgundyDeep shrink-0">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+            </svg>
+          </a>
+          <button type="button" onclick="toggleMobileMenu()" aria-label="Меню" class="lg:hidden p-2.5 rounded-xl bg-white/10 hover:bg-white/15 text-white shrink-0">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Мобильное меню -->
+      <div id="mobileMenu" class="hidden lg:hidden pb-4 pt-3 border-t border-white/10 space-y-1.5">
+        <a href="#about" onclick="toggleMobileMenu(false)" class="block px-3 py-2.5 rounded-xl hover:bg-white/10 font-semibold">О школе и лицензии</a>
+        <a href="#promos" onclick="toggleMobileMenu(false)" class="block px-3 py-2.5 rounded-xl bg-white/15 text-white font-bold">Акции — скидка 2 000 ₽</a>
+        <a href="#program" onclick="toggleMobileMenu(false)" class="block px-3 py-2.5 rounded-xl hover:bg-white/10 font-semibold">Обучение, класс и автодром</a>
+        <a href="#gallery" onclick="toggleMobileMenu(false)" class="block px-3 py-2.5 rounded-xl hover:bg-white/10 font-semibold">Фотоальбом</a>
+        <a href="#calculator" onclick="toggleMobileMenu(false)" class="block px-3 py-2.5 rounded-xl hover:bg-white/10 font-semibold">Калькулятор стоимости</a>
+        <a href="#docs" onclick="toggleMobileMenu(false)" class="block px-3 py-2.5 rounded-xl hover:bg-white/10 font-semibold">Сведения об организации</a>
+        <div class="pt-2 grid grid-cols-2 gap-2">
+          <button type="button" onclick="toggleMobileMenu(false); openModal('Запись с мобильного')" class="py-2.5 rounded-xl bg-white text-burgundyDeep text-xs font-extrabold">Записаться</button>
+          <a href="https://wa.me/79064080292" target="_blank" rel="noopener noreferrer" class="text-center py-2.5 rounded-xl bg-emerald-600 text-white text-xs font-extrabold">WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== БОРДОВЫЙ HERO ==================== -->
+  <section id="top" class="relative bg-white text-black pt-10 pb-16 sm:pt-16 sm:pb-24 border-b border-line overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex flex-wrap items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-burgundy/25 text-xs font-bold text-burgundy">
+            <span class="w-2 h-2 rounded-full bg-burgundy"></span>
+            Работаем с 2003 года • Прошли переаттестацию • Категория «B»
+          </div>
+          <h1 class="text-3xl sm:text-5xl font-black tracking-tight text-burgundy leading-[1.08]">
+            Обучение на права категории «B» в Волгограде
+          </h1>
+          <p class="text-base sm:text-lg text-black leading-relaxed max-w-2xl">
+            Вечерние занятия по будням (17:00–20:00) на пр-те Университетском, 88, практика с инструктором, закрытая площадка и сопровождение на экзамене. Скидка 2 000 ₽ по акциям «Студенческая» и «Приведи друга».
+          </p>
+          <div class="flex flex-wrap items-center gap-3 pt-1">
+            <button type="button" onclick="openModal('Запись на обучение (категория «B»)')" class="px-6 py-3.5 rounded-xl bg-burgundy hover:bg-burgundyLight text-white text-sm sm:text-base font-extrabold transition-colors shadow-sm">
+              Записаться в группу
+            </button>
+            <a href="#calculator" class="px-6 py-3.5 rounded-xl bg-white border border-burgundy/30 hover:border-burgundy text-burgundy text-sm sm:text-base font-bold transition-colors">
+              Рассчитать стоимость
+            </a>
+          </div>
+        </div>
+        <!-- Правая карточка с фото человека за рулём -->
+        <div class="lg:col-span-5">
+          <div class="rounded-3xl overflow-hidden bg-white border border-line shadow-burgundy">
+            <div class="aspect-[4/3] bg-white overflow-hidden relative">
+              <img
+                src="https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?auto=format&fit=crop&w=1200&q=85"
+                data-alt-src="https://images.pexels.com/photos/13861/pexels-photo-13861.jpeg?auto=compress&cs=tinysrgb&w=1200"
+                data-http-src="https://formulvolg.ucoz.ru/_ph/1/652960555.jpg"
+                alt="Человек за рулём автомобиля — обучение в автошколе Формула"
+                referrerpolicy="no-referrer"
+                onerror="handleFormulaMediaError(this)"
+                class="w-full h-full object-cover"
+              />
+              <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-burgundy text-white text-[11px] font-extrabold">
+                Практика за рулём • Категория «B»
+              </span>
+            </div>
+            <div class="p-6 space-y-4 bg-white">
+              <div class="grid grid-cols-3 gap-3 text-center">
+                <div class="p-3 rounded-2xl bg-white border border-line">
+                  <div class="text-xl font-black text-burgundy">2003</div>
+                  <div class="text-xs text-black">Год основания</div>
+                </div>
+                <div class="p-3 rounded-2xl bg-white border border-line">
+                  <div class="text-xl font-black text-black">«B»</div>
+                  <div class="text-xs text-black">Категория прав</div>
+                </div>
+                <div class="p-3 rounded-2xl bg-white border border-line">
+                  <div class="text-xl font-black text-burgundy">−2 000 ₽</div>
+                  <div class="text-xs text-black">По акциям</div>
+                </div>
+              </div>
+              <div class="text-sm text-black leading-relaxed">
+                Занятия проходят в вечернее время (17:00–20:00) по будням — удобно совмещать с учёбой в вузе/колледже или работой.
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== О ШКОЛЕ И ПРОСТЫМИ СЛОВАМИ ДЛЯ УЧЕНИКА ==================== -->
+  <section id="about" class="py-16 sm:py-20 bg-white border-b border-line">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-2xl mb-10">
+        <div class="text-xs font-extrabold uppercase tracking-widest text-burgundy mb-2">Официальный статус и условия</div>
+        <h2 class="text-2xl sm:text-4xl font-black tracking-tight text-burgundy">Коротко и понятно для будущего водителя</h2>
+        <p class="text-sm sm:text-base text-black mt-2">
+          Собрали главное из сведений автошколы простыми словами: как устроено обучение, где проходят занятия и что важно знать до старта.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="bg-white rounded-3xl p-7 border border-line shadow-sm space-y-3">
+          <div class="w-11 h-11 rounded-2xl bg-burgundy text-white flex items-center justify-center font-black">01</div>
+          <h3 class="text-lg font-extrabold text-black">Работаем с 2003 года, лицензия бессрочная</h3>
+          <p class="text-sm text-black leading-relaxed">
+            ЧПОУ «Автошкола Формула» основана 13 марта 2003 года, прошла переаттестацию и имеет бессрочную лицензию на обучение водителей категории «B» на русском языке.
+          </p>
+        </div>
+
+        <div class="bg-white rounded-3xl p-7 border border-line shadow-sm space-y-3">
+          <div class="w-11 h-11 rounded-2xl bg-burgundy text-white flex items-center justify-center font-black">02</div>
+          <h3 class="text-lg font-extrabold text-black">Срок 2,5 месяца и вечерние занятия</h3>
+          <p class="text-sm text-black leading-relaxed">
+            Очная форма обучения в группах длится 2,5 месяца. Теория проходит по будням с 17:00 до 20:00 (сб–вс — выходные), чтобы не мешать учёбе или работе.
+          </p>
+        </div>
+
+        <div class="bg-white rounded-3xl p-7 border border-line shadow-sm space-y-3">
+          <div class="w-11 h-11 rounded-2xl bg-burgundy text-white flex items-center justify-center font-black">03</div>
+          <h3 class="text-lg font-extrabold text-black">Класс в городе и площадка для практики</h3>
+          <p class="text-sm text-black leading-relaxed">
+            Теория — в Волгограде на пр-те Университетском, 88 (школа № 103, кабинет 35,4 кв. м). Закрытая площадка — в р.п. Светлый Яр (в 300 м на юго-восток от АЗС № 61).
+          </p>
+        </div>
+      </div>
+
+      <!-- Блок «Что важно знать ученику» -->
+      <div class="mt-8 rounded-3xl p-6 sm:p-8 bg-white border-2 border-burgundy/20 space-y-5">
+        <div class="text-xs font-extrabold uppercase tracking-widest text-burgundy">Памятка ученику</div>
+        <h3 class="text-xl sm:text-2xl font-black text-black">Как проходит обучение от записи до прав</h3>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-4 text-sm text-black">
+          <div class="p-4 rounded-2xl border border-line space-y-1.5">
+            <div class="font-extrabold text-burgundy">1. Запись и скидка</div>
+            <p class="text-sm leading-relaxed">Записываетесь по телефону 8 (906) 408-02-92 или через заявку; при наличии оснований применяется скидка 2 000 ₽ («Студенческая» или «Приведи друга»).</p>
+          </div>
+          <div class="p-4 rounded-2xl border border-line space-y-1.5">
+            <div class="font-extrabold text-burgundy">2. Теория в классе</div>
+            <p class="text-sm leading-relaxed">Изучаете ПДД, безопасность дорожного движения, устройство автомобиля и основы оказания первой помощи по программе категории «B».</p>
+          </div>
+          <div class="p-4 rounded-2xl border border-line space-y-1.5">
+            <div class="font-extrabold text-burgundy">3. Вождение с инструктором</div>
+            <p class="text-sm leading-relaxed">Отрабатываете базовые элементы на площадке и выезжаете на учебные маршруты в городских условиях.</p>
+          </div>
+          <div class="p-4 rounded-2xl border border-line space-y-1.5">
+            <div class="font-extrabold text-burgundy">4. Внутренний экзамен</div>
+            <p class="text-sm leading-relaxed">Успешно проходите итоговую аттестацию по итогам 2,5 месяцев обучения и готовитесь к выходу на экзамен в ГИБДД.</p>
+          </div>
+          <div class="p-4 rounded-2xl border-2 border-burgundy/35 bg-rose-50/40 space-y-1.5">
+            <div class="font-extrabold text-burgundy">5. Сопровождение на экзамене</div>
+            <p class="text-sm leading-relaxed">Сопровождаем учебную группу на экзамене в ГИБДД: организуем подачу учебного автомобиля и помогаем с оформлением документов на месте.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== АКЦИИ ==================== -->
+  <section id="promos" class="py-16 sm:py-20 bg-white border-b border-line">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-2xl mb-10">
+        <div class="text-xs font-extrabold uppercase tracking-widest text-burgundy mb-2">Специальные предложения</div>
+        <h2 class="text-2xl sm:text-4xl font-black tracking-tight text-burgundy">Скидки и сопровождение на экзамене</h2>
+        <p class="text-sm sm:text-base text-black mt-2">
+          Действуют скидки по акциям «Приведи друга» и «Студенческая» (−2 000 ₽), а также сопровождение на экзамене в ГИБДД на учебном автомобиле.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="rounded-3xl p-7 bg-white border border-line shadow-sm flex flex-col justify-between gap-6">
+          <div class="space-y-3">
+            <div class="flex items-center justify-between gap-2">
+              <span class="px-3 py-1 rounded-full bg-burgundy text-white text-xs font-extrabold uppercase">Акция</span>
+              <span class="text-lg font-black text-burgundy">−2 000 ₽</span>
+            </div>
+            <h3 class="text-xl font-extrabold text-black">«Приведи друга»</h3>
+            <p class="text-sm text-black leading-relaxed">
+              Приходите учиться вместе с другом или подругой и получите скидку 2 000 ₽ на обучение категории «B».
+            </p>
+          </div>
+          <button type="button" onclick="applyPromo('friend')" class="w-full py-3 rounded-xl bg-burgundy hover:bg-burgundyLight text-white text-sm font-extrabold transition-colors">
+            Применить скидку в калькуляторе
+          </button>
+        </div>
+
+        <div class="rounded-3xl p-7 bg-white border border-line shadow-sm flex flex-col justify-between gap-6">
+          <div class="space-y-3">
+            <div class="flex items-center justify-between gap-2">
+              <span class="px-3 py-1 rounded-full bg-burgundy text-white text-xs font-extrabold uppercase">Акция</span>
+              <span class="text-lg font-black text-burgundy">−2 000 ₽</span>
+            </div>
+            <h3 class="text-xl font-extrabold text-black">«Студенческая»</h3>
+            <p class="text-sm text-black leading-relaxed">
+              Скидка 2 000 ₽ для студентов вузов и колледжей. Вечерние занятия с 17:00 до 20:00 легко совмещать с учёбой.
+            </p>
+          </div>
+          <button type="button" onclick="applyPromo('student')" class="w-full py-3 rounded-xl bg-burgundy hover:bg-burgundyLight text-white text-sm font-extrabold transition-colors">
+            Применить скидку в калькуляторе
+          </button>
+        </div>
+
+        <div class="rounded-3xl p-7 bg-white border-2 border-burgundy/30 shadow-sm flex flex-col justify-between gap-6">
+          <div class="space-y-3">
+            <div class="flex items-center justify-between gap-2">
+              <span class="px-3 py-1 rounded-full bg-burgundyDeep text-white text-xs font-extrabold uppercase">Экзамен</span>
+              <span class="text-sm font-extrabold text-burgundy">ГИБДД</span>
+            </div>
+            <h3 class="text-xl font-extrabold text-black">Сопровождение на экзамене</h3>
+            <p class="text-sm text-black leading-relaxed">
+              Сопровождаем курсантов на экзамене в ГИБДД, предоставляем учебный автомобиль для сдачи практической части и помогаем сориентироваться на всех этапах.
+            </p>
+          </div>
+          <button type="button" onclick="openModal('Вопрос по сопровождению на экзамене')" class="w-full py-3 rounded-xl bg-burgundyDeep hover:bg-burgundyLight text-white text-sm font-extrabold transition-colors">
+            Уточнить условия экзамена
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== АДРЕС, СВЕДЕНИЯ И ФАЙЛЫ ДЛЯ СКАЧИВАНИЯ ==================== -->
+  <section id="location" class="py-16 sm:py-20 bg-white border-b border-line">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+
+        <!-- Увеличенный и более читаемый блок «Контакты и адрес» -->
+        <div class="lg:col-span-6 bg-white rounded-3xl p-7 sm:p-9 border-2 border-burgundy/20 space-y-6 shadow-sm">
+          <div class="space-y-3">
+            <div class="text-sm font-extrabold uppercase tracking-wider text-burgundy">Контакты и адрес</div>
+            <h2 class="text-2xl sm:text-4xl font-black text-burgundy leading-tight">Волгоград, пр-т Университетский, 88</h2>
+            <p class="text-base sm:text-lg text-black leading-relaxed">
+              Советский район, здание школы № 103. Ближайшая остановка общественного транспорта — <strong class="text-black">«Обувная фабрика»</strong>.
+            </p>
+          </div>
+
+          <div class="p-5 rounded-2xl bg-rose-50/40 border border-burgundy/20 space-y-2.5 text-sm sm:text-base leading-relaxed">
+            <div class="text-xs sm:text-sm font-extrabold text-burgundy uppercase tracking-wide">Проезд до ост. «Обувная фабрика»</div>
+            <p class="text-black"><strong class="text-black">Маршрутки:</strong> № 3с, № 23а, № 46а, № 174</p>
+            <p class="text-black"><strong class="text-black">Автобусы:</strong> № 2, № 25, № 52, № 77, № 85</p>
+          </div>
+
+          <div class="p-5 rounded-2xl bg-white border border-burgundy/20 space-y-3 text-sm sm:text-base leading-relaxed">
+            <div class="text-xs sm:text-sm font-extrabold text-burgundy uppercase tracking-wide">Адреса, экзамен и график работы</div>
+            <p class="text-black"><strong>Учебный кабинет:</strong> 400062, г. Волгоград, пр-кт Университетский, 88 (35,40 кв. м)</p>
+            <p class="text-black"><strong>Закрытая площадка:</strong> Волгоградская обл., Светлоярский р-н, р.п. Светлый Яр, в 300 м на юго-восток от АЗС № 61</p>
+            <p class="text-black"><strong>Сопровождение на экзамене:</strong> выезд на экзамен в ГИБДД и подача учебного автомобиля для практического этапа</p>
+            <p class="text-black"><strong>График:</strong> Пн–Пт с 17:00 до 20:00; Сб, Вс — выходные</p>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-3 pt-2">
+            <a href="tel:+79064080292" class="px-6 py-3.5 rounded-xl bg-burgundy text-white text-base font-extrabold hover:bg-burgundyLight transition-colors">
+              8 (906) 408-02-92
+            </a>
+            <button type="button" onclick="copyText('8 (906) 408-02-92')" class="px-5 py-3.5 rounded-xl bg-white border border-burgundy/30 text-sm font-bold text-black hover:border-burgundy transition-colors">
+              Скопировать телефон
+            </button>
+          </div>
+        </div>
+
+        <div id="docs" class="lg:col-span-6 bg-white rounded-3xl p-7 sm:p-9 border-2 border-burgundy/25 flex flex-col justify-between space-y-6 shadow-sm">
+          <div class="space-y-4">
+            <div class="text-xs font-extrabold uppercase tracking-widest text-burgundy">Сведения об образовательной организации</div>
+            <h3 class="text-2xl font-black text-burgundy">ЧПОУ «Автошкола Формула»</h3>
+
+            <!-- 3 компактные карточки со сведениями без лишней высоты -->
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-1">
+              <div class="rounded-2xl p-3.5 bg-rose-50/40 border border-burgundy/20 space-y-1.5">
+                <span class="block text-[11px] font-extrabold uppercase text-burgundy">Статус</span>
+                <div>
+                  <div class="text-base font-black text-black leading-snug">С 2003 года</div>
+                  <div class="text-xs text-black/80 mt-0.5 leading-snug">Лицензия бессрочная, переаттестация пройдена</div>
+                </div>
+              </div>
+
+              <div class="rounded-2xl p-3.5 bg-rose-50/40 border border-burgundy/20 space-y-1.5">
+                <span class="block text-[11px] font-extrabold uppercase text-burgundy">Руководство</span>
+                <div>
+                  <div class="text-sm font-black text-black leading-snug">Бондарева М. К.</div>
+                  <div class="text-xs text-black/80 mt-0.5 leading-snug">Учредитель и директор • срок 3 года</div>
+                </div>
+              </div>
+
+              <div class="rounded-2xl p-3.5 bg-rose-50/40 border border-burgundy/20 space-y-1.5">
+                <span class="block text-[11px] font-extrabold uppercase text-burgundy">Программа «B»</span>
+                <div>
+                  <div class="text-base font-black text-black leading-snug">2,5 месяца</div>
+                  <div class="text-xs text-black/80 mt-0.5 leading-snug">Очная форма, русский язык, приём 2025 — 103 чел.</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="flex flex-col sm:flex-row gap-3">
+            <button type="button" onclick="openFullSvedeniyaModal()" class="flex-1 py-3.5 px-5 rounded-xl bg-burgundy text-white font-extrabold text-sm sm:text-base text-center hover:bg-burgundyLight transition-colors">
+              Полные сведения (14 файлов)
+            </button>
+            <a href="https://yandex.ru/maps/?text=%D0%92%D0%BE%D0%BB%D0%B3%D0%BE%D0%B3%D1%80%D0%B0%D0%B4%2C%20%D0%BF%D1%80-%D1%82%20%D0%A3%D0%BD%D0%B8%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%82%D0%B5%D1%82%D1%81%D0%BA%D0%B8%D0%B9%2C%2088" target="_blank" rel="noopener noreferrer" class="py-3.5 px-5 rounded-xl bg-white border border-burgundy/30 text-burgundy font-extrabold text-sm sm:text-base text-center hover:border-burgundy transition-colors">
+              Яндекс Карты ↗
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== ОБУЧЕНИЕ, КЛАСС И АВТОДРОМ ==================== -->
+  <section id="program" class="py-16 sm:py-20 bg-white border-b border-line">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-2xl mb-10">
+        <div class="text-xs font-extrabold uppercase tracking-widest text-burgundy mb-2">Учебный процесс</div>
+        <h2 class="text-2xl sm:text-4xl font-black tracking-tight text-burgundy">Программа, класс, автодром и экзамен</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="bg-white rounded-3xl p-7 border border-line space-y-3">
+          <div class="text-xs font-extrabold uppercase text-burgundy">Теоретическая подготовка</div>
+          <h3 class="text-xl font-extrabold text-black">Класс на пр-те Университетском, 88</h3>
+          <p class="text-sm text-black leading-relaxed">
+            Занятия проходят в здании школы № 103 (кабинет рассчитан на 20 посадочных мест). Изучение ПДД, основ безопасности, устройства автомобиля и первой помощи.
+          </p>
+        </div>
+
+        <div class="bg-white rounded-3xl p-7 border border-line space-y-3">
+          <div class="text-xs font-extrabold uppercase text-burgundy">Закрытая площадка</div>
+          <h3 class="text-xl font-extrabold text-black">Автодром «Формула»</h3>
+          <p class="text-sm text-black leading-relaxed">
+            Отработка базовых элементов управления автомобилем на закрытой площадке перед выездом в городской поток.
+          </p>
+        </div>
+
+        <div class="bg-white rounded-3xl p-7 border border-line space-y-3">
+          <div class="text-xs font-extrabold uppercase text-burgundy">Практическое вождение</div>
+          <h3 class="text-xl font-extrabold text-black">Маршруты по Волгограду</h3>
+          <p class="text-sm text-black leading-relaxed">
+            Поэтапное вождение в реальных городских условиях Советского и соседних районов Волгограда с опытными мастерами производственного обучения.
+          </p>
+        </div>
+
+        <div class="bg-white rounded-3xl p-7 border-2 border-burgundy/25 space-y-3">
+          <div class="text-xs font-extrabold uppercase text-burgundy">Итоговый этап</div>
+          <h3 class="text-xl font-extrabold text-black">Сопровождение на экзамене</h3>
+          <p class="text-sm text-black leading-relaxed">
+            Сопровождаем группу на экзамене в ГИБДД, предоставляем учебный автомобиль для сдачи вождения и помогаем пройти процедуру спокойно и организованно.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== ФОТОАЛЬБОМ ==================== -->
+  <section id="gallery" class="py-16 sm:py-20 bg-white border-b border-line">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+        <div>
+          <div class="text-xs font-extrabold uppercase tracking-widest text-burgundy mb-2">Альбом автошколы</div>
+          <h2 class="text-2xl sm:text-4xl font-black tracking-tight text-burgundy">Фотоальбом</h2>
+        </div>
+        <p class="text-sm text-black max-w-md">
+          Снимки автодрома и учебных классов из альбома сайта. Нажмите на любое фото, чтобы открыть в полном размере.
+        </p>
+      </div>
+
+      <div id="sitePhotosGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Заполняется скриптом -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== КАЛЬКУЛЯТОР СТОИМОСТИ ==================== -->
+  <section id="calculator" class="py-16 sm:py-20 bg-white border-b border-line">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-10">
+        <div class="text-xs font-extrabold uppercase tracking-widest text-burgundy mb-2">Онлайн-расчёт</div>
+        <h2 class="text-2xl sm:text-4xl font-black tracking-tight text-burgundy">Калькулятор обучения категории «B»</h2>
+        <p class="text-sm text-black mt-2">
+          Выберите КПП, акцию и удобное время — заявка сразу сформируется для отправки в WhatsApp.
+        </p>
+      </div>
+
+      <div class="bg-white rounded-3xl p-6 sm:p-10 border border-line shadow-sm">
+        <form onsubmit="sendCalcToWhatsApp(event)" class="space-y-6">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+            <div>
+              <label for="gearSelect" class="block text-xs font-extrabold uppercase tracking-wider text-burgundy mb-2">Коробка передач</label>
+              <select id="gearSelect" onchange="recalc()" class="w-full px-4 py-3 rounded-xl bg-white border border-line text-sm font-bold text-black focus:outline-none focus:border-burgundy">
+                <option value="mkpp">Механика (МКПП)</option>
+                <option value="akpp">Автомат (АКПП)</option>
+              </select>
+            </div>
+
+            <div>
+              <label for="promoSelect" class="block text-xs font-extrabold uppercase tracking-wider text-burgundy mb-2">Акция / скидка</label>
+              <select id="promoSelect" onchange="recalc()" class="w-full px-4 py-3 rounded-xl bg-white border border-line text-sm font-bold text-black focus:outline-none focus:border-burgundy">
+                <option value="student">«Студенческая» (−2 000 ₽)</option>
+                <option value="friend">«Приведи друга» (−2 000 ₽)</option>
+                <option value="none">Без скидки</option>
+              </select>
+            </div>
+          </div>
+
+          <div>
+            <label for="timeSelect" class="block text-xs font-extrabold uppercase tracking-wider text-burgundy mb-2">Удобное расписание</label>
+            <select id="timeSelect" onchange="recalc()" class="w-full px-4 py-3 rounded-xl bg-white border border-line text-sm font-bold text-black focus:outline-none focus:border-burgundy">
+              <option value="Вечерние занятия по будням (17:00–20:00)">Вечерние занятия по будням (17:00–20:00)</option>
+              <option value="Утренние / дневные занятия">Утренние / дневные занятия</option>
+              <option value="Группа выходного дня">Группа выходного дня</option>
+            </select>
+          </div>
+
+          <div class="p-5 rounded-2xl bg-burgundy text-white flex flex-wrap items-center justify-between gap-4">
+            <div>
+              <div id="calcLabel" class="text-xs text-rose-100/90">МКПП • «Студенческая» (−2 000 ₽)</div>
+              <div id="calcPrice" class="text-2xl sm:text-3xl font-black text-white mt-0.5">28 000 ₽</div>
+            </div>
+            <div class="text-xs text-rose-100/90">Сопровождение на экзамене • Поэтапная оплата</div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label for="calcName" class="block text-xs font-extrabold uppercase tracking-wider text-burgundy mb-2">Ваше имя</label>
+              <input id="calcName" type="text" required placeholder="Артём" class="w-full px-4 py-3 rounded-xl bg-white border border-line text-sm text-black focus:outline-none focus:border-burgundy" />
+            </div>
+            <div>
+              <label for="calcPhone" class="block text-xs font-extrabold uppercase tracking-wider text-burgundy mb-2">Ваш телефон</label>
+              <input id="calcPhone" type="tel" required placeholder="+7 (___) ___-__-__" class="w-full px-4 py-3 rounded-xl bg-white border border-line text-sm text-black focus:outline-none focus:border-burgundy" />
+            </div>
+          </div>
+
+          <button type="submit" class="w-full py-3.5 px-6 rounded-xl bg-burgundy hover:bg-burgundyLight text-white font-extrabold text-sm sm:text-base transition-colors shadow-sm">
+            Отправить заявку на обучение в WhatsApp
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== БОРДОВЫЙ ФУТЕР ==================== -->
+  <footer class="bg-burgundyDeep text-rose-100/85 border-t border-white/10 pb-20 sm:pb-0">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
+      <div>© 2026 ЧПОУ «Автошкола Формула» • г. Волгоград, пр-т Университетский, 88</div>
+      <div class="flex items-center gap-4">
+        <a href="tel:+79064080292" class="text-white font-bold hover:underline">8 (906) 408-02-92</a>
+        <a href="https://wa.me/79064080292" target="_blank" rel="noopener noreferrer" class="text-emerald-400 font-bold hover:underline">WhatsApp</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Мобильная нижняя панель -->
+  <div class="sm:hidden fixed bottom-0 inset-x-0 z-40 bg-burgundyDeep/95 backdrop-blur-md border-t border-white/10 px-3 py-2.5 flex items-center gap-2 shadow-2xl">
+    <a href="tel:+79064080292" class="flex-1 py-2.5 rounded-xl bg-white/10 text-white text-center text-xs font-extrabold">📞 Позвонить</a>
+    <a href="https://wa.me/79064080292" target="_blank" rel="noopener noreferrer" class="flex-1 py-2.5 rounded-xl bg-emerald-600 text-white text-center text-xs font-extrabold">WhatsApp</a>
+    <button type="button" onclick="openModal('Запись с мобильного')" class="px-4 py-2.5 rounded-xl bg-white text-burgundyDeep text-center text-xs font-extrabold">Запись</button>
+  </div>
+
+  <!-- Модальное окно записи -->
+  <div id="enrollModal" class="fixed inset-0 z-50 hidden bg-black/70 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-md w-full p-7 border border-line shadow-2xl">
+      <div class="flex items-center justify-between mb-3">
+        <h3 id="modalTitle" class="text-xl font-black text-burgundy">Записаться в автошколу</h3>
+        <button type="button" onclick="closeModal()" class="p-2 rounded-xl hover:bg-black/5 text-black">✕</button>
+      </div>
+      <p class="text-xs text-black mb-5">Оставьте контакты — перезвоним или ответим в WhatsApp по номеру 8 (906) 408-02-92.</p>
+      <form onsubmit="submitModal(event)" class="space-y-3.5">
+        <input id="mName" type="text" required placeholder="Ваше имя*" class="w-full px-4 py-3 rounded-xl bg-white border border-line text-sm text-black focus:outline-none focus:border-burgundy" />
+        <input id="mPhone" type="tel" required placeholder="Ваш телефон*" class="w-full px-4 py-3 rounded-xl bg-white border border-line text-sm text-black focus:outline-none focus:border-burgundy" />
+        <button type="submit" class="w-full py-3.5 rounded-xl bg-burgundy hover:bg-burgundyLight text-white font-extrabold text-sm transition-colors">
+          Отправить заявку в WhatsApp
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Модальное окно просмотра фото -->
+  <div id="photoViewer" class="fixed inset-0 z-50 hidden bg-black/90 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="relative max-w-4xl w-full bg-burgundyDeep rounded-3xl overflow-hidden border border-white/15 shadow-2xl">
+      <div class="flex items-center justify-between px-5 py-3.5 border-b border-white/10 text-white">
+        <div id="pvTitle" class="font-bold text-sm sm:text-base">Фотография</div>
+        <button type="button" onclick="closePhotoViewer()" class="p-2 rounded-xl bg-white/10 hover:bg-white/20 text-white">✕</button>
+      </div>
+      <div class="p-4 sm:p-6 bg-black flex items-center justify-center">
+        <img
+          id="pvImg"
+          alt="Просмотр фото"
+          referrerpolicy="no-referrer"
+          onerror="handleFormulaMediaError(this)"
+          class="max-h-[72vh] max-w-full object-contain rounded-xl"
+        />
+      </div>
+    </div>
+  </div>
+
+  <!-- Модальное окно «Полные сведения» -->
+  <div id="fullSvedeniyaModal" class="fixed inset-0 z-50 hidden bg-black/75 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white text-black rounded-3xl max-w-3xl w-full max-h-[88vh] flex flex-col overflow-hidden border border-line shadow-2xl">
+      <div class="px-6 py-4 bg-burgundy text-white flex items-center justify-between gap-3 shrink-0">
+        <div>
+          <div class="text-[11px] font-extrabold uppercase tracking-widest text-rose-100/90">ЧПОУ «Автошкола Формула»</div>
+          <h3 class="text-lg sm:text-xl font-black">Полные сведения и файлы (14 разделов)</h3>
+        </div>
+        <button type="button" onclick="closeFullSvedeniyaModal()" class="w-9 h-9 rounded-xl bg-white/15 hover:bg-white/25 text-white flex items-center justify-center font-black">✕</button>
+      </div>
+
+      <div id="fullSvedeniyaBody" class="p-6 overflow-y-auto space-y-4 text-sm text-black leading-relaxed">
+        <div class="p-4 rounded-2xl bg-rose-50/40 border border-burgundy/20 space-y-1.5">
+          <div class="font-extrabold text-burgundy">Основные сведения организации</div>
+          <p><strong>Наименование:</strong> Частное профессиональное образовательное учреждение «Автошкола Формула» (ЧПОУ «Автошкола Формула»).</p>
+          <p><strong>Дата создания:</strong> 13 марта 2003 г. • <strong>Лицензия:</strong> бессрочная • <strong>Язык обучения:</strong> русский.</p>
+          <p><strong>Учредитель и директор:</strong> Бондарева Мария Кузьминична (срок полномочий по Уставу — 3 года).</p>
+          <p><strong>Юридический адрес:</strong> 400011, г. Волгоград, ул. Панфиловская, д. 3, кв. 35.</p>
+          <p><strong>Учебный кабинет:</strong> 400062, г. Волгоград, пр-кт Университетский, 88 (35,40 кв. м, 20 мест).</p>
+          <p><strong>Закрытая площадка:</strong> Волгоградская обл., Светлоярский р-н, р.п. Светлый Яр, в 300 м на юго-восток от АЗС № 61.</p>
+          <p><strong>Приём обучающихся:</strong> 2018 — 76, 2019 — 60, 2020 — 56, 2021 — 70, 2022 — 49, 2023 — 66, 2024 — 58, 2025 — 103 чел.</p>
+        </div>
+
+        <div id="modalFilesList" class="space-y-2.5"></div>
+      </div>
+
+      <div class="px-6 py-4 bg-rose-50/40 border-t border-line flex flex-wrap items-center justify-between gap-3 shrink-0">
+        <button type="button" onclick="downloadAllSvedeniyaArchive()" class="px-4 py-2.5 rounded-xl bg-burgundy hover:bg-burgundyLight text-white text-xs font-extrabold transition-colors">
+          ⬇ Скачать сводный файл (.txt)
+        </button>
+        <button type="button" onclick="closeFullSvedeniyaModal()" class="px-4 py-2.5 rounded-xl bg-white border border-line text-black text-xs font-bold hover:border-burgundy transition-colors">
+          Закрыть
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div id="toast" class="fixed bottom-20 sm:bottom-5 right-5 z-50 hidden bg-burgundyDeep text-white px-5 py-3.5 rounded-2xl shadow-2xl border border-white/20 text-sm font-bold"></div>
+
+  <!-- ==================== СКРИПТЫ ==================== -->
+  <script>
+    // Фотографии из альбома сайта formulvolg.ucoz.ru
+    const sitePhotos = [
+      {
+        title: 'Автодром (17.04.2019)',
+        src: 'https://formulvolg.ucoz.ru/_ph/1/652960555.jpg',
+        altSrc: 'https://formulvolg.ucoz.ru/_ph/1/1/652960555.jpg',
+      },
+      {
+        title: 'Автодром (17.04.2019)',
+        src: 'https://formulvolg.ucoz.ru/_ph/1/81278114.jpg',
+        altSrc: 'https://formulvolg.ucoz.ru/_ph/1/1/81278114.jpg',
+      },
+      {
+        title: 'Автодром (17.04.2019)',
+        src: 'https://formulvolg.ucoz.ru/_ph/1/34263432.jpg',
+        altSrc: 'https://formulvolg.ucoz.ru/_ph/1/1/34263432.jpg',
+      },
+      {
+        title: 'Автодром (17.04.2019)',
+        src: 'https://formulvolg.ucoz.ru/_ph/1/613238796.jpg',
+        altSrc: 'https://formulvolg.ucoz.ru/_ph/1/1/613238796.jpg',
+      },
+      {
+        title: 'Учебный класс — фото 20 (10.01.2016)',
+        src: 'https://formulvolg.ucoz.ru/_ph/1/668937904.jpg',
+        altSrc: 'https://formulvolg.ucoz.ru/_ph/1/1/668937904.jpg',
+      },
+      {
+        title: 'Учебный класс — фото 19 (10.01.2016)',
+        src: 'https://formulvolg.ucoz.ru/_ph/1/846004434.jpg',
+        altSrc: 'https://formulvolg.ucoz.ru/_ph/1/1/846004434.jpg',
+      },
+      {
+        title: 'Учебный класс — фото 18 (10.01.2016)',
+        src: 'https://formulvolg.ucoz.ru/_ph/1/557062112.jpg',
+        altSrc: 'https://formulvolg.ucoz.ru/_ph/1/1/557062112.jpg',
+      },
+      {
+        title: 'Учебный класс — фото 17 (10.01.2016)',
+        src: 'https://formulvolg.ucoz.ru/_ph/1/390550773.jpg',
+        altSrc: 'https://formulvolg.ucoz.ru/_ph/1/1/390550773.jpg',
+      },
+    ];
+
+    // Полный перечень всех 14 файлов и разделов со старого сайта (formulvolg.ucoz.ru)
+    const downloadableItems = [
+      {
+        id: 'osnovnye-svedeniya',
+        group: 'svedeniya',
+        badge: 'Основные сведения',
+        title: 'Сведения об образовательной организации',
+        sourceUrl: 'https://formulvolg.ucoz.ru/index/osnovnye_svedenija/0-6',
+        fileName: 'Formula_01_Osnovnye_svedeniya.txt',
+        summary: 'ЧПОУ «Автошкола Формула». Дата создания: 13 марта 2003 г. Учредитель и директор: Бондарева Мария Кузьминична. Класс: г. Волгоград, пр-кт Университетский, 88. Закрытая площадка: Волгоградская обл., Светлоярский р-н, р.п. Светлый Яр, в 300 м на юго-восток от АЗС № 61. Тел.: 8(906)4080292.',
+      },
+      {
+        id: 'struktura-ustav',
+        group: 'svedeniya',
+        badge: 'Структура и управление',
+        title: 'Структура, органы управления и Устав',
+        sourceUrl: 'https://formulvolg.ucoz.ru/index/struktura_i_organy_upravlenija/0-7',
+        fileName: 'Formula_02_Struktura_i_Ustav.txt',
+        summary: 'Высший орган Учреждения — Учредитель (Бондарева Мария Кузьминична, п. 5.1 Устава). Руководство осуществляет директор (срок полномочий по Уставу — 3 года, п. 5.3 Устава, п. 3 ст. 26 ФЗ «Об образовании в РФ»).',
+      },
+      {
+        id: 'dokumenty-licenziya',
+        group: 'svedeniya',
+        badge: 'Документы',
+        title: 'Устав, лицензия и заключение ГИБДД',
+        sourceUrl: 'https://formulvolg.ucoz.ru/index/dokumenty/0-8',
+        fileName: 'Formula_03_Dokumenty_i_Licenziya.txt',
+        summary: 'Устав образовательной организации, лицензия на осуществление образовательной деятельности (срок действия — бессрочно), заключение ГИБДД о соответствии учебно-материальной базы.',
+      },
+      {
+        id: 'obrazovanie-programma',
+        group: 'svedeniya',
+        badge: 'Образование',
+        title: 'Программа категории «B», учебный план и приём',
+        sourceUrl: 'https://formulvolg.ucoz.ru/index/obrazovanie/0-9',
+        fileName: 'Formula_04_Obrazovanie_i_Priem.txt',
+        summary: 'Категория «B», форма обучения: очная (групповые занятия), срок: 2,5 месяца, язык: русский. Приём по договорам: 2018 — 76, 2019 — 60, 2020 — 56, 2021 — 70, 2022 — 49, 2023 — 66, 2024 — 58, 2025 — 103 чел.',
+      },
+      {
+        id: 'obrazovatelnye-standarty',
+        group: 'svedeniya',
+        badge: 'Образовательные стандарты',
+        title: 'Федеральные требования и программы подготовки',
+        sourceUrl: 'https://formulvolg.ucoz.ru/index/obrazovatelnye_standarty/0-10',
+        fileName: 'Formula_05_Obrazovatelnye_standarty.txt',
+        summary: 'Примерная и рабочая программы профессионального обучения водителей транспортных средств категории «B» в соответствии с ФЗ «Об образовании в РФ» и требованиями Минпросвещения и МВД России.',
+      },
+      {
+        id: 'mto-baza',
+        group: 'svedeniya',
+        badge: 'МТО и оснащённость',
+        title: 'Учебный класс и закрытая площадка',
+        sourceUrl: 'https://formulvolg.ucoz.ru/index/materialno_tekhnicheskoe_obespechenie_i_osnashhennost_obrazovatelnogo_processa/0-11',
+        fileName: 'Formula_06_MTO_Klass_i_Ploshadka.txt',
+        summary: 'Учебный кабинет: 400062, г. Волгоград, пр-кт Университетский, 88 (35,40 кв. м, 20 посадочных мест). Закрытая площадка: Волгоградская обл., Светлоярский район, р.п. Светлый Яр, в 300 м на юго-восток от АЗС № 61.',
+      },
+      {
+        id: 'stipendii-i-podderzhka',
+        group: 'svedeniya',
+        badge: 'Стипендии и поддержка',
+        title: 'Условия оплаты, рассрочка и акции',
+        sourceUrl: 'https://formulvolg.ucoz.ru/index/stipendii_i_inye_vidy_materialnoj_podderzhki/0-12',
+        fileName: 'Formula_07_Stipendii_i_Podderzhka.txt',
+        summary: 'Государственные стипендии и общежития не предусмотрены. Действуют акции: «Приведи друга» (скидка 2 000 ₽) и «Студенческая» (скидка 2 000 ₽), а также поэтапная оплата обучения.',
+      },
+      {
+        id: 'platnye-uslugi',
+        group: 'svedeniya',
+        badge: 'Платные услуги',
+        title: 'Договор на обучение и порядок расчётов',
+        sourceUrl: 'https://formulvolg.ucoz.ru/index/platnye_obrazovatelnye_uslugi/0-13',
+        fileName: 'Formula_08_Platnye_uslugi.txt',
+        summary: 'Обучение водителей категории «B» осуществляется на основании договора об оказании платных образовательных услуг с сопровождением на экзамене в ГИБДД.',
+      },
+      {
+        id: 'finansovo-hozyajstvennaya',
+        group: 'svedeniya',
+        badge: 'Финансово-хоз. деятельность',
+        title: 'Финансовое обеспечение и смета расходов',
+        sourceUrl: 'https://formulvolg.ucoz.ru/index/finansovo_khozjajstvennaja_dejatelnost/0-14',
+        fileName: 'Formula_09_Finansovo_hozyajstvennaya.txt',
+        summary: 'Финансирование образовательной деятельности ЧПОУ «Автошкола Формула» осуществляется за счёт средств физических лиц по договорам об образовании.',
+      },
+      {
+        id: 'vakantnye-mesta',
+        group: 'svedeniya',
+        badge: 'Вакантные места',
+        title: 'Набор в учебные группы категории «B»',
+        sourceUrl: 'https://formulvolg.ucoz.ru/index/vakantnye_mesta_dlja_prijoma_perevoda/0-15',
+        fileName: 'Formula_10_Vakantnye_mesta.txt',
+        summary: 'Ведётся приём в новые учебные группы категории «B» (очная форма, срок обучения 2,5 месяца; занятия Пн–Пт 17:00–20:00). Запись по тел. 8 (906) 408-02-92.',
+      },
+      {
+        id: 'rukovodstvo-kadry',
+        group: 'materials',
+        badge: 'Руководство и контакты',
+        title: 'Сведения о руководстве и график работы',
+        sourceUrl: 'https://formulvolg.ucoz.ru/index/rukovodstvo/0-26',
+        fileName: 'Formula_11_Rukovodstvo_i_Kontakty.txt',
+        summary: 'Директор: Бондарева Мария Кузьминична. График работы (пр-кт Университетский, 88): Пн–Пт 17:00–20:00, Сб–Вс — выходные. Тел.: 8 (906) 408-02-92.',
+      },
+      {
+        id: 'vopros-otvet',
+        group: 'materials',
+        badge: 'Вопрос — ответ',
+        title: 'Частые вопросы будущих курсантов',
+        sourceUrl: 'https://formulvolg.ucoz.ru/gb',
+        fileName: 'Formula_12_Vopros_otvet.txt',
+        summary: 'Ответы на вопросы по поступлению, медицинской справке, расписанию вечерних занятий (17:00–20:00), автодрому и сопровождению на экзамене в ГИБДД.',
+      },
+      {
+        id: 'avtodrom-i-klass',
+        group: 'materials',
+        badge: 'Автодром и класс',
+        title: 'Сведения об автодроме и учебных классах',
+        sourceUrl: 'https://formulvolg.ucoz.ru/photo/1',
+        fileName: 'Formula_13_Avtodrom_i_Klass.txt',
+        summary: 'Материалы об учебном кабинете на пр-те Университетском, 88 (школа № 103) и закрытой площадке в р.п. Светлый Яр.',
+      },
+      {
+        id: 'fotoalbom-arhiv',
+        group: 'materials',
+        badge: 'Фотоальбом',
+        title: 'Архив фотографий автодрома и классов',
+        sourceUrl: 'https://formulvolg.ucoz.ru/photo/',
+        fileName: 'Formula_14_Fotoalbom_Arhiv.txt',
+        summary: 'Перечень фотографий из фотоальбома автошколы «Формула» (снимки автодрома от 17.04.2019 и учебных классов от 10.01.2016).',
+      },
+    ];
+
+    let toastTimer = null;
+
+    function openFullSvedeniyaModal() {
+      const list = document.getElementById('modalFilesList');
+      if (list) {
+        list.innerHTML = downloadableItems.map((doc, idx) => `
+          <div class="p-3.5 rounded-2xl bg-white border border-line flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <div class="min-w-0">
+              <div class="text-[11px] font-extrabold text-burgundy uppercase">#${idx + 1} • ${doc.badge}</div>
+              <div class="font-bold text-black">${doc.title}</div>
+              <div class="text-xs text-black/75 mt-0.5">${doc.summary}</div>
+            </div>
+            <div class="flex items-center gap-2 shrink-0">
+              <button type="button" onclick="downloadDocFile('${doc.id}')" class="px-3 py-2 rounded-xl bg-burgundy text-white text-xs font-extrabold hover:bg-burgundyLight transition-colors">
+                ⬇ Скачать
+              </button>
+              <a href="${doc.sourceUrl}" target="_blank" rel="noopener noreferrer" class="px-3 py-2 rounded-xl bg-white border border-line text-xs font-bold text-black hover:border-burgundy transition-colors">
+                ↗
+              </a>
+            </div>
+          </div>
+        `).join('');
+      }
+      document.getElementById('fullSvedeniyaModal').classList.remove('hidden');
+      document.body.classList.add('overflow-hidden');
+    }
+
+    function closeFullSvedeniyaModal() {
+      document.getElementById('fullSvedeniyaModal').classList.add('hidden');
+      document.body.classList.remove('overflow-hidden');
+    }
+
+    function downloadAllSvedeniyaArchive() {
+      try {
+        const lines = [
+          'ЧПОУ «АВТОШКОЛА ФОРМУЛА» — ПОЛНЫЙ СВОД ФАЙЛОВ И СВЕДЕНИЙ (14 РАЗДЕЛОВ)',
+          '==========================================================================',
+          '',
+        ];
+        downloadableItems.forEach((doc, idx) => {
+          lines.push(`${idx + 1}. [${doc.badge}] ${doc.title}`);
+          lines.push(`   Файл: ${doc.fileName}`);
+          lines.push(`   Описание: ${doc.summary}`);
+          lines.push(`   Ссылка: ${doc.sourceUrl}`);
+          lines.push('');
+        });
+        const blob = new Blob([lines.join('\n')], { type: 'text/plain;charset=utf-8' });
+        const url = URL.createObjectURL(blob);
+        const link = document.createElement('a');
+        link.href = url;
+        link.download = 'Formula_Vse_14_Razdelov_i_Faylov.txt';
+        document.body.appendChild(link);
+        link.click();
+        document.body.removeChild(link);
+        setTimeout(() => URL.revokeObjectURL(url), 1000);
+        showToast('Скачиваем сводный файл со всеми 14 разделами...');
+      } catch (err) {
+        console.error('Ошибка скачивания сводного файла:', err);
+        showToast('Не удалось скачать сводный файл');
+      }
+    }
+
+    function downloadDocFile(itemId) {
+      const doc = downloadableItems.find((d) => d.id === itemId);
+      if (!doc) return;
+      try {
+        const content = [
+          `ЧПОУ «АВТОШКОЛА ФОРМУЛА» — ${doc.title.toUpperCase()}`,
+          `====================================================`,
+          `Раздел: ${doc.badge}`,
+          `Содержание:\n${doc.summary}`,
+          `\nСтраница на сайте: ${doc.sourceUrl}`,
+          `Адрес класса: г. Волгоград, пр-кт Университетский, 88 (ост. «Обувная фабрика»)`,
+          `Телефон: 8 (906) 408-02-92`,
+        ].join('\n');
+
+        const blob = new Blob([content], { type: 'text/plain;charset=utf-8' });
+        const url = URL.createObjectURL(blob);
+        const link = document.createElement('a');
+        link.href = url;
+        link.download = doc.fileName;
+        document.body.appendChild(link);
+        link.click();
+        document.body.removeChild(link);
+        setTimeout(() => URL.revokeObjectURL(url), 1000);
+        showToast(`Скачиваем файл: ${doc.fileName}`);
+      } catch (err) {
+        console.error('Ошибка скачивания файла:', err);
+        showToast('Не удалось сформировать файл для скачивания');
+      }
+    }
+
+    function renderSitePhotos() {
+      const grid = document.getElementById('sitePhotosGrid');
+      if (!grid) return;
+      grid.innerHTML = sitePhotos.map((p, idx) => `
+        <button type="button" onclick="openPhotoViewer(${idx})" class="group text-left bg-white rounded-3xl overflow-hidden border border-line hover:border-burgundy transition-all shadow-sm">
+          <div class="aspect-[4/3] bg-white overflow-hidden relative">
+            <img
+              src="${p.src}"
+              data-alt-src="${p.altSrc}"
+              data-http-src="${p.src.replace('https://', 'http://')}"
+              alt="${p.title}"
+              referrerpolicy="no-referrer"
+              onerror="handleFormulaMediaError(this)"
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+            />
+          </div>
+          <div class="p-4 flex items-center justify-between gap-2 bg-white">
+            <span class="text-sm font-bold text-black truncate">${p.title}</span>
+            <span class="text-xs font-extrabold text-burgundy shrink-0">Открыть →</span>
+          </div>
+        </button>
+      `).join('');
+    }
+
+    function openPhotoViewer(idx) {
+      const p = sitePhotos[idx];
+      if (!p) return;
+      document.getElementById('pvTitle').textContent = p.title;
+      const pvImg = document.getElementById('pvImg');
+      pvImg.removeAttribute('data-tried-alt');
+      pvImg.removeAttribute('data-tried-http');
+      pvImg.removeAttribute('data-fallback');
+      pvImg.setAttribute('data-alt-src', p.altSrc);
+      pvImg.setAttribute('data-http-src', p.src.replace('https://', 'http://'));
+      pvImg.alt = p.title;
+      pvImg.src = p.src;
+      document.getElementById('photoViewer').classList.remove('hidden');
+    }
+
+    function closePhotoViewer() {
+      document.getElementById('photoViewer').classList.add('hidden');
+    }
+
+    function toggleMobileMenu(force) {
+      const el = document.getElementById('mobileMenu');
+      el.classList.toggle('hidden', typeof force === 'boolean' ? !force : undefined);
+    }
+
+    function applyPromo(promoKey) {
+      const sel = document.getElementById('promoSelect');
+      if (sel) {
+        sel.value = promoKey;
+        recalc();
+      }
+      document.getElementById('calculator').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function recalc() {
+      const gear = document.getElementById('gearSelect').value;
+      const promo = document.getElementById('promoSelect').value;
+      const base = gear === 'mkpp' ? 30000 : 32000;
+      const discount = promo === 'none' ? 0 : 2000;
+      const total = base - discount;
+
+      const gearText = gear === 'mkpp' ? 'МКПП' : 'АКПП';
+      const promoText =
+        promo === 'student'
+          ? '«Студенческая» (−2 000 ₽)'
+          : promo === 'friend'
+          ? '«Приведи друга» (−2 000 ₽)'
+          : 'Без скидки';
+
+      document.getElementById('calcLabel').textContent = `${gearText} • ${promoText}`;
+      document.getElementById('calcPrice').textContent = `${total.toLocaleString('ru-RU')} ₽`;
+    }
+
+    function sendCalcToWhatsApp(e) {
+      e.preventDefault();
+      const name = document.getElementById('calcName').value.trim() || 'Ученик';
+      const phone = document.getElementById('calcPhone').value.trim();
+      const label = document.getElementById('calcLabel').textContent;
+      const price = document.getElementById('calcPrice').textContent;
+      const sched = document.getElementById('timeSelect').value;
+      const text = encodeURIComponent(
+        `Здравствуйте! Заявка в ЧПОУ «Автошкола Формула» (Волгоград):\nИмя: ${name}\nТелефон: ${phone}\nПараметры: ${label}\nРасписание: ${sched}\nСтоимость: ${price}`
+      );
+      showToast('Открываем WhatsApp...');
+      window.open(`https://wa.me/79064080292?text=${text}`, '_blank', 'noopener,noreferrer');
+    }
+
+    function openModal(title) {
+      document.getElementById('modalTitle').textContent = title || 'Записаться в автошколу';
+      document.getElementById('enrollModal').classList.remove('hidden');
+    }
+
+    function closeModal() {
+      document.getElementById('enrollModal').classList.add('hidden');
+    }
+
+    function submitModal(e) {
+      e.preventDefault();
+      const name = document.getElementById('mName').value.trim();
+      const phone = document.getElementById('mPhone').value.trim();
+      const title = document.getElementById('modalTitle').textContent;
+      const text = encodeURIComponent(`Здравствуйте! ${title}\nИмя: ${name}\nТелефон: ${phone}`);
+      closeModal();
+      e.target.reset();
+      showToast('Заявка сформирована — открываем WhatsApp...');
+      window.open(`https://wa.me/79064080292?text=${text}`, '_blank', 'noopener,noreferrer');
+    }
+
+    function copyText(val) {
+      try {
+        const ta = document.createElement('textarea');
+        ta.value = val;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+        showToast(`Скопировано: ${val}`);
+      } catch (err) {
+        showToast(val);
+      }
+    }
+
+    function showToast(msg) {
+      const el = document.getElementById('toast');
+      el.textContent = msg;
+      el.classList.remove('hidden');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => el.classList.add('hidden'), 3000);
+    }
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        closeModal();
+        closePhotoViewer();
+        closeFullSvedeniyaModal();
+      }
+    });
+
+    window.addEventListener('DOMContentLoaded', () => {
+      renderSitePhotos();
+      recalc();
+    });
+  </script>
+</body>
+</html>
